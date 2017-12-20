@@ -86,8 +86,19 @@ Ao iniciar o servidor, sua aplicação podera ser acessada pela url `**http://lo
 
 # PostgreSQL
 
-Execute o Portable PostgreSQL disponibilizado na pasta do Prodígio (padrão `C:\Prodemge\databases\postgre_portable\PortablePostgreSQL.exe`).  
+### Iniciando o Servidor
 
+Execute o Portable PostgreSQL disponibilizado na pasta do Prodígio (_como padrão em `C:\Prodemge\databases\postgre_portable\PortablePostgreSQL.exe`_).  
+
+Na barra de tarefas do Windows clique com o botão direito no ícone do PostgreSQL e selecione `Progs > Start PostgreSQL`.
+
+![Startando Banco de Dados](./imagens/postgresql/1-start.png)
+
+Um prompt irá abrir com a mensagem "server starting" confirmando a inicialização do servidor. O prompt deverá ser **mantido aberto** durante o desenvolvimento. 
+
+### Abrindo o pgAdmin 
+
+![](./imagens/postgresql/3-start-pgadmin.png)
   
 
 
