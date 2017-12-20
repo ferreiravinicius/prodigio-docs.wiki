@@ -1,6 +1,3 @@
-Configurando o Ambiente de Desenvolvimento
-===
-
 1. [Maven](#maven)
     - [Configurando a Instalação](#configurando-a-instalação)
     - [Setando o Arquivo de Configuração (XML)](#setando-o-arquivo-de-configuração)
