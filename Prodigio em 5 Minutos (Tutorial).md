@@ -37,16 +37,16 @@ Uma Entidade é a representação de uma classe do domínio. Normalmente é a cl
 Nesta etapa iremos criar uma entidade para "Tarefas".
 
 **Importante**  
-> Conforme as regras de nomenclatura do Prodigio, as entidades devem iniciar com *letra maiúscula* e ter o sufixo *VO*. 
+> Conforme as regras de nomenclatura do Prodigio, as entidades devem iniciar com **letra maiúscula** e ter o sufixo **VO**. 
 > Por exemplo, uma entidade para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
-> As entidades devem ser *obrigatoriamente* criadas no domínio da aplicação, sendo assim, no diretório `tutorial-domain`.
+> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `*nomedaaplicacao*-domain`.
 
 Para criar uma entidade, clique com o botão direito sobre o diretório `tutorial-domain` e pressione `New > Class`.  
 Certifique-se de que os campos estão preenchidos conforme imagem abaixo e pressione `Finish`.
 
 ![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)
 
-<small>O package deve conter como sufixo o nome do domínio `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </small>
+<sup>O package deve conter como sufixo o nome do domínio `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </sup>
 
 Uma vez com a classe gerada, herde de `ProVO` e crie crie os atributos conforme o código abaixo.
 
