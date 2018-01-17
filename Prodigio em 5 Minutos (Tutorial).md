@@ -33,9 +33,10 @@ Agora basta aguardar o processo de atualização.
 
 ### Criando uma Entidade
 
-Uma Entidade é a representação de uma classe do domínio. 
+Uma Entidade é a representação de uma classe do domínio. Normalmente é a classe que representa um objeto que sera persistido.  
+Nesta etapa iremos criar uma entidade para "Tarefas".
 
-> **Importante**  
+**Importante**  
 > Conforme as regras de nomenclatura do Prodigio, as entidades devem iniciar com *letra maiúscula* e ter o sufixo *VO*. 
 > Por exemplo, uma entidade para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
 > As entidades devem ser *obrigatoriamente* criadas no domínio da aplicação, sendo assim, no diretório `tutorial-domain`.
@@ -46,6 +47,73 @@ Certifique-se de que os campos estão preenchidos conforme imagem abaixo e press
 ![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)
 
 <small>O package deve conter como sufixo o nome do domínio `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </small>
+
+Uma vez com a classe gerada, herde de `ProVO` e crie crie os atributos conforme o código abaixo.
+
+```java
+package br.gov.prodemge.prodigio.tutorial.entidades.tarefa;
+
+import java.util.Date;
+
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+import br.gov.prodigio.entidades.ProVO;
+
+@Entity
+@Table(name="tarefa")
+public class TarefaVO extends ProVO {
+
+	private static final long serialVersionUID = -4314992947793025006L;
+
+	private Long id;
+	private String descricao;
+	private Date dataInicial;
+	private Date dataFinal;
+	
+	@Id
+	@GeneratedValue(strategy=GenerationType.SEQUENCE)
+	public Long getId() {
+		return id;
+	}
+	
+	public void setId(Long id) {
+		this.id = id;
+	}
+	
+	public String getDescricao() {
+		return descricao;
+	}
+	
+	public void setDescricao(String descricao) {
+		this.descricao = descricao;
+	}
+	
+	public Date getDataInicial() {
+		return dataInicial;
+	}
+	
+	public void setDataInicial(Date dataInicial) {
+		this.dataInicial = dataInicial;
+	}
+	
+	public Date getDataFinal() {
+		return dataFinal;
+	}
+	
+	public void setDataFinal(Date dataFinal) {
+		this.dataFinal = dataFinal;
+	}	
+}
+```
+
+### Criando o Controller
+
+
+
 
 
 
