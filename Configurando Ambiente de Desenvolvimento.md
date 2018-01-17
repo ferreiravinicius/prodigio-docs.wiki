@@ -5,7 +5,10 @@
 	- [Criando o Servidor](#criando-o-servidor)
 	- [Configurando o Servidor e Conexões (standalone)](#configurando-o-servidor-e-conexões)
 	- [Adicionando o Projeto ao Servidor](#adicionando-o-projeto-ao-servidor)
-3. [PostgreSQL (Banco de Dados)](#)
+3. [PostgreSQL (Banco de Dados)](#postgresql)
+	- [Iniciando o Servidor](#iniciando-o-servidor)
+	- [Configurando Conexão ao Servidor e Banco de Dados](#configurando-conexão-e-banco-de-dados)
+	
 
 
 # Maven
@@ -102,7 +105,7 @@ Na barra de tarefas do Windows clique com o botão direito no ícone do PostgreS
 
 Um prompt irá abrir com a mensagem "server starting" confirmando a inicialização do servidor. O prompt deverá ser **mantido aberto** durante o desenvolvimento. 
 
-### Configurando e Conectando ao Servidor 
+### Configurando Conexão e Banco de Dados 
 
 Inicie o `pgAdmin` clicando com o botâo direito no ícone do PostgreSQL, disponível na barra de tarefas e selecione `Progs > Start pgAdmin`.
 
