@@ -55,7 +55,12 @@ Em `Runtime JRE` marque `Alternate JRE` e selecione o `jdk1.8.0_72` e clique em 
 
 ### Configurando o Servidor e Conexões
 
+**Nota**
+
 Na view `Servers` do Eclipse Luna abra o arquivo de configuração do servidor em `Filesets > Configuration File > standalone.xml`.  
+
+![Editar Standalone.xml](./imagens/jboss/8-standalone-view-servers.png)
+
 Na tag `datasource`, nos atributos `jndi-name` e `pool-name` troque "*NOMEAPLICACAO*" pelo nome da sua aplicação.  
 Na tag `connection-url` troque "*NOMEBANCODEDADOS*" pelo nome que sera dado ao banco de dados.
 
@@ -71,7 +76,8 @@ Salve o arquivo e o servidor estará devidamente configurado.
 
 ### Adicionando o Projeto ao Servidor
 
-**Nota:** para este passo é necessário ter [criado um projeto do Prodígio](#).
+**Nota:** para este passo é necessário já ter [criado um projeto do Prodígio](#).
+Caso queira prosseguir apenas com a configuração de ambiente, e retornar posteriormente para configurar a aplicação, pule para a [configuração do banco de dados](#postgreSQL).
 
 Na view `Servers` clique com o botâo direito no servidor JBoss e selecione `Add and Remove`.
 
@@ -96,9 +102,36 @@ Na barra de tarefas do Windows clique com o botão direito no ícone do PostgreS
 
 Um prompt irá abrir com a mensagem "server starting" confirmando a inicialização do servidor. O prompt deverá ser **mantido aberto** durante o desenvolvimento. 
 
-### Abrindo o pgAdmin 
+### Configurando e Conectando ao Servidor 
 
-![](./imagens/postgresql/3-start-pgadmin.png)
+Inicie o `pgAdmin` clicando com o botâo direito no ícone do PostgreSQL, disponível na barra de tarefas e selecione `Progs > Start pgAdmin`.
+
+![Iniciando o pgAdmin](./imagens/postgresql/3-start-pgadmin.png)
+
+Selecione `Adicionar conexão a um servidor` clicando no ícone da tomada.
+
+![Nova conexão com banco de dados](./imagens/postgresql/4-novaconexao.png)
+
+Configure as propriedades do novo servidor conforme a imagem abaixo.
+Em `Nome` escolha um nome para identificar a conexão, em `Máquina` insira o hostname ou IP do banco de dados e pressione `OK`.
+
+![Configurando Propriedades do Servidor](./imagens/postgresql/5-dados-servidor.png)
+
+Uma vez com a conexão criada e configurada, dê um duplo clique sobre a label da conexão para inciar a conexão com banco.
+Em seguida pressione com o botão direito sob o submenu `Bancos de Dados` e selecione `Novo Banco de Dados`.
+
+![Criando um Banco de Dados](./imagens/postgresql/4.5-novo-banco-de-dados.png)
+
+Configure as propriedades da conexão conforme imagem abaixo.
+Em `nome` escolha um nome para o banco de dados da sua aplicação, em `Dono` selecione `postgres` e pressione `OK`.
+
+![Configurando Banco de Dados](./imagens/postgresql/6-novo-banco-dados.png)
+
+Após a configuração do banco de dados certifique-se de [configurar o servidor JBoss apropriadamente com as informações da conexâo](#configurando-o-servidor-e-conexões).
+
+
+
+
   
 
 
