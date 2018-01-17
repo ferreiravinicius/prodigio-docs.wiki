@@ -39,7 +39,7 @@ Nesta etapa iremos criar uma entidade para "Tarefas".
 **Importante**  
 > Conforme as regras de nomenclatura do Prodigio, as entidades devem iniciar com **letra maiúscula** e ter o sufixo **VO**. 
 > Por exemplo, uma entidade para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
-> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `*nomedaaplicacao*-domain`.
+> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `nomedaaplicacao-domain`.
 
 Para criar uma entidade, clique com o botão direito sobre o diretório `tutorial-domain` e pressione `New > Class`.  
 Certifique-se de que os campos estão preenchidos conforme imagem abaixo e pressione `Finish`.
@@ -111,6 +111,14 @@ public class TarefaVO extends ProVO {
 ```
 
 ### Criando o Controller
+
+Um Controller...
+
+**Importante**  
+> Conforme as regras de nomenclatura do Prodigio, os controllers devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
+> Por exemplo, uma entidade para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
+> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `nomedaaplicacao-domain`.
+
 
 
 
