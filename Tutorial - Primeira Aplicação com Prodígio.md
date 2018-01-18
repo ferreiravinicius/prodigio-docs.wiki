@@ -48,7 +48,7 @@ Certifique-se de que os campos estão preenchidos conforme imagem abaixo e press
 
 <sup>O package deve conter como sufixo o nome do domínio `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </sup>
 
-Uma vez com a classe gerada, herde de `ProVO` e crie crie os atributos conforme o código abaixo.
+Uma vez com a classe gerada, herde de `ProVO` e crie os atributos conforme o código abaixo.
 
 ```java
 package br.gov.prodemge.prodigio.tutorial.entidades.tarefa;
@@ -116,10 +116,36 @@ Um Controller...
 
 **Importante**  
 > Conforme as regras de nomenclatura do Prodigio, os controllers devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
-> Por exemplo, uma entidade para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
-> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `nomedaaplicacao-domain`.
+> Por exemplo, um controller para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioCtr`.  
+> Os controllers devem ser **obrigatoriamente** criadas no **frontend** da aplicação, sendo assim, no diretório `nomedaaplicacao-frontend`.
 
+Para criar um *controller*, clique com o botão direito sobre o diretório `tutorial-frontend` e pressione `New > Class`.  
+Em seguida preencha os campos conforme imagem abaixo.
 
+![Novo Controller](./imagens/tutorial-rapido/6-novo-controller.png)
+
+<sup>^1O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa`</sup>
+
+Uma vez com a classe gerada, herde de `ProCtr<TarefaVO>` e sobescreva o método `doAfterCompose()` conforme o código abaixo. 
+
+```java
+package br.gov.prodemge.prodigio.tutorial.controle.tarefa;
+
+import org.zkoss.zk.ui.Component;
+
+import br.gov.prodemge.prodigio.tutorial.entidades.tarefa.TarefaVO;
+import br.gov.prodigio.controle.ProCtr;
+
+public class TarefaCtr extends ProCtr<TarefaVO> {
+
+	@Override
+	public void doAfterCompose(Component componente) throws Exception {
+		super.doAfterCompose(componente);
+		pesquisar();
+	}
+	
+}
+```
 
 
 
