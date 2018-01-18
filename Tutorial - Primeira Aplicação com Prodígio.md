@@ -1,8 +1,14 @@
-# Conhecendo o Caso de Uso
 
-TODO
+- [Introdução](#introdução)
+- [Criando o Projeto](#criando-novo-projeto)
+- [Verificando Dependências] (#verificando-dependencias)
+- [Criando Entidade](#criando-uma-entidade)
+- [Criando Controller] (#criando-o-controller)
+- [Criando Interface (zul)] (#criando-a-zul)
 
-# Colocando em Prática
+### Introdução
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut.
 
 ### Criando Novo Projeto
 
@@ -147,11 +153,13 @@ public class TarefaCtr extends ProCtr<TarefaVO> {
 }
 ```
 
-### Criando o Zul
+<sup><sup>1</sup> O método sobrescrito `doAfterCompose()` executa algum código após renderizar os componentes na página.</sup>
+
+### Criando a Zul
 
 Os arquivos com extensão `.zul` são as telas da aplicação, que utilizam as tecnologias do [ZK](https://www.zkoss.org), que é um framework para criação de interfaces gráficas baseadas em componentes.  
 
-**Regra de Nomenclatura**
+**Regras de Nomenclatura**
 > Os nomes das interfaces devem ser em **minúsculas** e sem prefixo ou sufixo.
 > Exemplo: uma *zul* para "funcionário" devera ser `funcionario.zul`.
 
