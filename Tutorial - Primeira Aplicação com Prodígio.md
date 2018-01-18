@@ -10,6 +10,7 @@
 
 Este tutorial tem como objetivo introduzir os conceitos iniciais e essenciais para o desenvolvimento de uma aplicação utilizando o Metaframework Prodigio.  
 Abordaremos como criar Entidades, Controllers, Interfaces e Regras de Negócio.
+Utilizaremos um caso de uso simples, que consiste apenas em uma entidade que registra tarefas, com descrição e datas.
 
 ### Criando Novo Projeto
 
@@ -17,14 +18,14 @@ No Eclipse Luna pressione `Ctrl + N` para criar um novo projeto e selecione `Pro
 
 ![Criando Novo Projeto](./imagens/tutorial-rapido/1-novo-projeto.png) 
 
-Em `Project name` escolha um nome para sua aplicação e clique em `Finish`.  
-Neste tutorial iremos nomear o projeto como `tutorial`.
+No campo `Project name` digite um nome para sua aplicação e clique em `Finish`.  
+Neste tutorial iremos nomear o projeto como `tutorial` e partiremos do princípio de que você esteja fazendo o mesmo.
 
 ![Configurando Novo Projeto](./imagens/tutorial-rapido/2-novo-projeto-config.png)
 
 ### Verificando Dependências
 
-Verifique se o projeto esta configurado com a versão mais recente do Prodigio acessando no diretório principal do projeto o arquivo `tutorial > pom.xml`. 
+Verifique se o projeto está configurado com a versão mais recente do Prodigio, para isso abra o arquivo de configuração do Maven na pasta principal, em `tutorial > pom.xml`. 
 
 ```xml
 ...
@@ -32,21 +33,23 @@ Verifique se o projeto esta configurado com a versão mais recente do Prodigio a
 ...
 ```
 
-Em seguida, para atualizar as dependências selecione os arquivos do projeto e pressione com o botão direito `Maven > Update Project` (atalho `ALT + F5`), marque a opção `Force Update of Snapshots/Releases`, selecione todas as pastas do projeto e pressione `OK`.
+Em seguida, para atualizar as dependências selecione os diretórios do projeto, no `Project Explorer` do Eclipse, clique com o botão direito sobre eles e selecione `Maven > Update Project` (atalho `ALT + F5`). Marque a opção `Force Update of Snapshots/Releases`, selecione todas as pastas do projeto e pressione `OK`.
 
 ![Atualizando Dependências](./imagens/tutorial-rapido/3-atualiza-dependencias.png)
 
-Agora basta aguardar o processo de atualização.
+Agora basta aguardar o processo de atualização das dependências.
 
 ### Criando uma Entidade
 
 Uma Entidade é a representação de uma classe do domínio. Normalmente é a classe que representa um objeto que sera persistido.  
 Nesta etapa iremos criar uma entidade para "Tarefas".
 
-**Importante**  
-> Conforme as regras de nomenclatura do Prodigio, as entidades devem iniciar com **letra maiúscula** e ter o sufixo **VO**. 
-> Por exemplo, uma entidade para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
-> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `nomedaaplicacao-domain`.
+**Regras de Nomenclatura**  
+> As entidades devem iniciar com **letra maiúscula** e ter o sufixo **VO**. 
+> Por exemplo, uma entidade que representa um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
+
+**Importante**
+> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `nomeaplicacao-domain`.
 
 Para criar uma entidade, clique com o botão direito sobre o diretório `tutorial-domain` e pressione `New > Class`.  
 Certifique-se de que os campos estão preenchidos conforme imagem abaixo e pressione `Finish`.
@@ -119,12 +122,14 @@ public class TarefaVO extends ProVO {
 
 ### Criando o Controller
 
-Um Controller...
+Um Controller [TODO]
 
-**Importante**  
-> Conforme as regras de nomenclatura do Prodigio, os controllers devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
-> Por exemplo, um controller para um caso de uso de um "funcionáio" deve ser ser nomeada `FuncionarioCtr`.  
-> Os controllers devem ser **obrigatoriamente** criadas no **frontend** da aplicação, sendo assim, no diretório `nomedaaplicacao-frontend`.
+**Regras de Nomenclatura**  
+> Os *Controllers* devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
+> Por exemplo, um *controller* para a entidade "funcionáio" deve ser ser nomeada `FuncionarioCtr`.  
+
+**Importante**
+> Os *ontrollers* devem ser **obrigatoriamente** criadas no **frontend** da aplicação, sendo assim, no diretório `nomeaplicacao-frontend`.
 
 Para criar um *controller*, clique com o botão direito sobre o diretório `tutorial-frontend` e pressione `New > Class`.  
 Em seguida preencha os campos conforme imagem abaixo.
@@ -154,7 +159,7 @@ public class TarefaCtr extends ProCtr<TarefaVO> {
 }
 ```
 
-<sup><sup>1</sup> O método sobrescrito `doAfterCompose()` executa algum código após renderizar os componentes na página.</sup>
+<sup><sup>1</sup>O método sobrescrito `doAfterCompose()` executa algum código após renderizar os componentes na página.</sup>
 
 ### Criando a Zul
 
@@ -162,12 +167,12 @@ Os arquivos com extensão `.zul` são as telas da aplicação, que utilizam as t
 
 **Regras de Nomenclatura**
 > Os nomes das interfaces devem ser em **minúsculas** e sem prefixo ou sufixo.
-> Exemplo: uma *zul* para "funcionário" devera ser `funcionario.zul`.
+> Por exemplo, uma *zul* para "funcionário" devera ser nomeada `funcionario.zul`.
 
 **Importante**
 > As *zuls* devem ser criadas no **frontend** da aplicação.
 
-Para criar uma *zul*, clique com o botão direito sobre o diretório `/tutorial-frontend/src/main/webapp/br/gov/prodemge/prodigio/tutorial/visao` e através do menu `New > Folder` crie uma subpasta com o nome de `tarefa`.
+Para criar uma *zul*, clique com o botão direito sobre o diretório `/tutorial-frontend/src/main/webapp/br/gov/prodemge/prodigio/tutorial/visao` e selecione `New > Folder` e então crie uma subpasta com o nome de `tarefa`.
 
 ![Criando a pasta da Zul](./imagens/tutorial-rapido/7-new-folder.png)
 
@@ -175,13 +180,14 @@ Uma vez com o diretório criado, clique com o botão direito sobre ele, selecion
 
 ![Criando a Zul](./imagens/tutorial-rapido/8-nova-zul.png)
 
+Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 
 ```xml
 <window id="tarefa_window"
 	apply="br.gov.prodemge.prodigio.tutorial.controle.tarefa.TarefaCtr"
 	sizable="true" title="Tarefa">
 		<div id="barradebotoes" align="right"/>
-	
+
 		<selecaobox>
 		<sylistbox id="listaSelecao">
 			<auxhead class="cabecalhoPesquisa">
@@ -189,8 +195,6 @@ Uma vez com o diretório criado, clique com o botão direito sobre ele, selecion
 					<label value="ID:" />
 					<intboxarg id="idArg"></intboxarg>
 				</auxheader>
-
-
 			</auxhead>
 
 			<listhead id="cabecalho">
@@ -201,10 +205,7 @@ Uma vez com o diretório criado, clique com o botão direito sobre ele, selecion
 				<listcellbind label="id">
 				</listcellbind>
 			</listitem>
-
-
 		</sylistbox>
-
 	</selecaobox>
 
 	<manutencaobox>
@@ -217,10 +218,14 @@ Uma vez com o diretório criado, clique com o botão direito sobre ele, selecion
 			</tablechildren>
 		</tablelayout>
 	</manutencaobox>
-
 </window>
 
 ```
+
+Neste artigo não entraremos em detalhes sobre a criação de interfaces. Acesse a [documentação dos componentes](#) para aprofundar no assunto.
+
+ 
+
 
 
  
