@@ -129,7 +129,7 @@ Um Controller [TODO]
 > Por exemplo, um *controller* para a entidade "funcionáio" deve ser ser nomeada `FuncionarioCtr`.  
 
 **Importante**
-> Os *ontrollers* devem ser **obrigatoriamente** criadas no **frontend** da aplicação, sendo assim, no diretório `nomeaplicacao-frontend`.
+> Os *controllers* devem ser **obrigatoriamente** criados no **frontend** da aplicação, sendo assim, no diretório `nomeaplicacao-frontend`.
 
 Para criar um *controller*, clique com o botão direito sobre o diretório `tutorial-frontend` e pressione `New > Class`.  
 Em seguida preencha os campos conforme imagem abaixo.
