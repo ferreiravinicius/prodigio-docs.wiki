@@ -1,14 +1,15 @@
 
 - [Introdução](#introdução)
 - [Criando o Projeto](#criando-novo-projeto)
-- [Verificando Dependências] (#verificando-dependencias)
+- [Verificando Dependências](#verificando-dependencias)
 - [Criando Entidade](#criando-uma-entidade)
-- [Criando Controller] (#criando-o-controller)
-- [Criando Interface (zul)] (#criando-a-zul)
+- [Criando Controller](#criando-o-controller)
+- [Criando Interface (zul)](#criando-a-zul)
 
 ### Introdução
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut.
+Este tutorial tem como objetivo introduzir os conceitos iniciais e essenciais para o desenvolvimento de uma aplicação utilizando o Metaframework Prodigio.  
+Abordaremos como criar Entidades, Controllers, Interfaces e Regras de Negócio.
 
 ### Criando Novo Projeto
 
@@ -52,7 +53,7 @@ Certifique-se de que os campos estão preenchidos conforme imagem abaixo e press
 
 ![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)
 
-<sup>O package deve conter como sufixo o nome do domínio `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </sup>
+<sup><sup>1</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </sup>
 
 Uma vez com a classe gerada, herde de `ProVO` e crie os atributos conforme o código abaixo.
 
