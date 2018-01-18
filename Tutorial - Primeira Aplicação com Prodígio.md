@@ -124,7 +124,7 @@ Em seguida preencha os campos conforme imagem abaixo.
 
 ![Novo Controller](./imagens/tutorial-rapido/6-novo-controller.png)
 
-<sup>^1O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa`</sup>
+<sup><sup>1</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa`</sup>
 
 Uma vez com a classe gerada, herde de `ProCtr<TarefaVO>` e sobescreva o método `doAfterCompose()` conforme o código abaixo. 
 
@@ -147,7 +147,74 @@ public class TarefaCtr extends ProCtr<TarefaVO> {
 }
 ```
 
+### Criando o Zul
 
+Os arquivos com extensão `.zul` são as telas da aplicação, que utilizam as tecnologias do [ZK](https://www.zkoss.org), que é um framework para criação de interfaces gráficas baseadas em componentes.  
+
+**Regra de Nomenclatura**
+> Os nomes das interfaces devem ser em **minúsculas** e sem prefixo ou sufixo.
+> Exemplo: uma *zul* para "funcionário" devera ser `funcionario.zul`.
+
+**Importante**
+> As *zuls* devem ser criadas no **frontend** da aplicação.
+
+Para criar uma *zul*, clique com o botão direito sobre o diretório `/tutorial-frontend/src/main/webapp/br/gov/prodemge/prodigio/tutorial/visao` e através do menu `New > Folder` crie uma subpasta com o nome de `tarefa`.
+
+![Criando a pasta da Zul](./imagens/tutorial-rapido/7-new-folder.png)
+
+Uma vez com o diretório criado, clique com o botão direito sobre ele, selecione `New > File`, nomeie o novo arquivo como `tarefa.zul` e clique em `Finish`.
+
+![Criando a Zul](./imagens/tutorial-rapido/8-nova-zul.png)
+
+
+```xml
+<window id="tarefa_window"
+	apply="br.gov.prodemge.prodigio.tutorial.controle.tarefa.TarefaCtr"
+	sizable="true" title="Tarefa">
+		<div id="barradebotoes" align="right"/>
+	
+		<selecaobox>
+		<sylistbox id="listaSelecao">
+			<auxhead class="cabecalhoPesquisa">
+				<auxheader>
+					<label value="ID:" />
+					<intboxarg id="idArg"></intboxarg>
+				</auxheader>
+
+
+			</auxhead>
+
+			<listhead id="cabecalho">
+				<listheadersort label="ID" value="id" />
+			</listhead>
+
+			<listitem height="25px">
+				<listcellbind label="id">
+				</listcellbind>
+			</listitem>
+
+
+		</sylistbox>
+
+	</selecaobox>
+
+	<manutencaobox>
+		<tablelayout>
+			<tablechildren>
+				<vbox>
+					<label value="ID:" />
+					<label value="@{classecontrole.objetoAtual.id}" />
+				</vbox>
+			</tablechildren>
+		</tablelayout>
+	</manutencaobox>
+
+</window>
+
+```
+
+
+ 
 
 
 
