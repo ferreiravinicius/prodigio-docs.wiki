@@ -1,15 +1,21 @@
+1. TextBox
+	- TextBoxBind (#componente-textboxbind)
+	- DateBoxBind (#componente-dateboxbind)
+
+
 ### Componente TextBoxBind
 
-Caixa de texto.
+Este componente é uma **caixa de texto** pode ser utilizado quando é necessário adicionar um campo do tipo **String**.  
+Por exemplo, um campo para digitar o "nome" em uma entidade "funcionário".
 
-Este componente pode ser utilizado quando é necessário adicionar um campo do tipo **String**.  
-Por exemplo, um campo para digitar o "nome" ou "endereço" de um funcionário.
+- Vinculando Objetos ao Componente
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `id` vincula um objeto ao componente especificando o **nome do atributo**.
 
-- Atributos
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_
-	- `id` vincula um objeto ao componente especificando o **nome do atributo**
-
-
+- Propriedades 
+	- `type` se setado como **password** os caracteres serão substituídor por asteríscos.
+	
+**Exemplos**
 ```xml
 <textboxbind 
 	nomeDoObjeto="classecontrole.objetoAtual.atributo">
@@ -23,3 +29,32 @@ ou
 	id="atributoDoObjetoNaClasseDominio">
 </textboxbind>
 ```
+
+
+### Componente DateBoxBind
+
+Este componente é uma **caixa de edição** que armazena uma data. Após clicar no ícone, um calendário irá surgir para uma data ser selecionada pelo usuário.
+
+- Vinculando Objetos ao Componente
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `id` vincula um objeto ao componente especificando o **nome do atributo**.
+
+**Exemplos**
+```xml
+<dateboxbind 
+	nomeDoObjeto="classecontrole.objetoAtual.atributoData">
+</dateboxbind>
+```
+
+ou
+
+```xml
+<dateboxbind 
+	id="atributoDataDoObjetoNaClasseDominio">
+</dateboxbind>
+```
+  
+
+
+
+
