@@ -1,7 +1,9 @@
-1. TextBox
+1. Componentes
 	- [TextBoxBind](#componente-textboxbind)
 	- [DateBoxBind](#componente-dateboxbind)
 	- [CpfBoxBind](#componente-cpfdateboxbind)
+	- [MoneyBoxBind](#componente-moneyboxbind)
+	- [TelefoneBoxBind](#componente-telefoneboxbind)
 
 ### Componente TextBoxBind
 
@@ -54,7 +56,7 @@ ou
 
 ```xml
 <dateboxbind 
-	id="atributoDataDoObjetoNaClasseDominio">
+	id="atributoData">
 </dateboxbind>
 ```
   
@@ -66,7 +68,7 @@ Este componente é uma **caixa de texto** com máscara de CPF, recebendo valores
 
 - Vinculando Objetos ao Componente
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
-	- `id` vincula um objeto ao componente especificando o **nome do atributo**.
+	- `id` vincula um objeto ao componente especificando o **nome do atributo** especificado na classe domínio.
 
 **Exemplos**
 ```xml
@@ -79,14 +81,52 @@ ou
 
 ```xml
 <dateboxbind 
-	id="atributoCpfDoObjetoNaClasseDominio">
+	id="atributoCpf">
 </dateboxbind>
 ```
 
+### Componente MoneyBoxBind
 
+![MoneyBoxBind](./imagens/componentes/moneyboxbind.png)
 
+Este componente é uma **caixa de texto** com máscara de moeda, recebe valores do tipo **BigDecimal**.
 
+- Vinculando Objetos ao Componente
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `id` vincula um objeto ao componente especificando o **nome do atributo** especificado na classe domínio.
 
+**Exemplos**
+```xml
+<cpfboxbind 
+	nomeDoObjeto="classecontrole.objetoAtual.atributoBigDecimal">
+</cpfboxbind>
+```
 
+ou
+
+```xml
+<dateboxbind 
+	id="atributoBigdDecimal">
+</dateboxbind>
+```
+
+### Componente TelefoneBoxBind
+
+**Importante**
+> Componente em fase de desenvolvilmento, o bind deve ser feito através do *nomeDoObjeto*.
+
+![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png)
+
+Este componente é uma **caixa de texto** com máscara de telefone, recebe valores do tipo **String**.
+
+- Vinculando Objetos ao Componente
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+
+**Exemplos**
+```xml
+<telefoneboxbind 
+	nomeDoObjeto="classecontrole.objetoAtual.atributoTelefone">
+</telefoneboxbind>
+```
   
   

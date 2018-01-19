@@ -243,7 +243,8 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 </window>
 ```
 
-Neste artigo não entraremos em detalhes sobre a criação de interfaces. Acesse a [documentação dos componentes](#) para aprofundar no assunto.
+Neste artigo não entraremos em detalhes sobre a criação de interfaces. Acesse a [documentação dos componentes](componentes) para aprofundar no assunto.
+
 
 ### 
 
