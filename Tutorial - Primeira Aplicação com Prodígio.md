@@ -186,9 +186,9 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 <window id="tarefa_window"
 	apply="br.gov.prodemge.prodigio.tutorial.controle.tarefa.TarefaCtr"
 	sizable="true" title="Tarefa">
-		<div id="barradebotoes" align="right"/>
+	<div id="barradebotoes" align="right" />
 
-		<selecaobox>
+	<selecaobox>
 		<sylistbox id="listaSelecao">
 			<auxhead class="cabecalhoPesquisa">
 				<auxheader>
@@ -199,12 +199,18 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 
 			<listhead id="cabecalho">
 				<listheadersort label="ID" value="id" />
+				<listheadersort label="Descricao" value="descricao" />
+				<listheadersort label="Data Inicial" value="dataInicial" />
+				<listheadersort label="Data Final" value="dataFinal" />
 			</listhead>
 
 			<listitem height="25px">
-				<listcellbind label="id">
-				</listcellbind>
+				<listcellbind label="id"></listcellbind>
+				<listcellbind label="descricao"></listcellbind>
+				<listcellbind label="dataInicial"></listcellbind>
+				<listcellbind label="dataFinal"></listcellbind>
 			</listitem>
+
 		</sylistbox>
 	</selecaobox>
 
@@ -212,17 +218,34 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 		<tablelayout>
 			<tablechildren>
 				<vbox>
-					<label value="ID:" />
+					<label value="Id" />
 					<label value="@{classecontrole.objetoAtual.id}" />
+
+					<label value="Descrição " />
+					<textboxbind
+						nomeDoObjeto="classecontrole.objetoAtual.descricao">
+					</textboxbind>
+
+					<label value="Data Inical " />
+					<dateboxbind
+						nomeDoObjeto="classecontrole.objetoAtual.dataInicial">
+					</dateboxbind>
+
+					<label value="Data Final " />
+					<dateboxbind
+						nomeDoObjeto="classecontrole.objetoAtual.dataFinal">
+					</dateboxbind>
 				</vbox>
 			</tablechildren>
 		</tablelayout>
 	</manutencaobox>
-</window>
 
+</window>
 ```
 
 Neste artigo não entraremos em detalhes sobre a criação de interfaces. Acesse a [documentação dos componentes](#) para aprofundar no assunto.
+
+
 
  
 
