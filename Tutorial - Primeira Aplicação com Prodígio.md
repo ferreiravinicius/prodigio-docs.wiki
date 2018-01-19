@@ -246,7 +246,17 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 Neste artigo não entraremos em detalhes sobre a criação de interfaces. Acesse a [documentação dos componentes](componentes) para aprofundar no assunto.
 
 
-### 
+### Criando Regras de Negócio
+
+As Regras de Negócio...
+
+**Regras de Nomenclatura**  
+> As regras de negócio devem iniciar com **letra maiúscula** e ter o sufixo **RN**. 
+> Por exemplo, uma classe com regras de negócio para uma entidade que representa um "funcionáio" deve ser ser nomeada `FuncionarioRN`.
+  
+**Importante**
+> As regras de negócio devem ser **obrigatoriamente** criadas no **backend** da aplicação, sendo assim, no diretório `nomeaplicacao-backend`.
+
 
  
 

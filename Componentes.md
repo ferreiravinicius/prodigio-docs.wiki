@@ -1,9 +1,11 @@
-1. Componentes
+1. Entrada
 	- [TextBoxBind](#componente-textboxbind)
 	- [DateBoxBind](#componente-dateboxbind)
 	- [CpfBoxBind](#componente-cpfdateboxbind)
 	- [MoneyBoxBind](#componente-moneyboxbind)
 	- [TelefoneBoxBind](#componente-telefoneboxbind)
+2. Containers
+	- [F]
 
 ### Componente TextBoxBind
 
@@ -129,4 +131,28 @@ Este componente é uma **caixa de texto** com máscara de telefone, recebe valor
 </telefoneboxbind>
 ```
   
-  
+### Componente Tabbox
+
+![Tabbox](./imagens/componentes/tabbox.png)
+
+Este componente é um *container* usado para agrupar componentes em abas separadas.  
+Apenas uma aba é exibida por vez e é útil quando uma interface possuí muitos componentes e precisa de organização.
+
+**Exemplo**
+```xml
+<tabbox>
+	<tabs>
+		<tab label="Primeira Aba" />
+		<tab label="Segunda Aba" />
+	</tabs>
+	<tabpanels>
+		<tabpanel>
+			//Conteúdo da primeira aba
+		</tabpanel>
+		<tabpanel>
+			//Conteúdo da segunda aba
+		</tabpanel>
+	</tabpanels>
+</tabbox>
+```
+
