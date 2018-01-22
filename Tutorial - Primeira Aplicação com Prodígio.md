@@ -257,7 +257,36 @@ As Regras de Negócio...
 **Importante**
 > As regras de negócio devem ser **obrigatoriamente** criadas no **backend** da aplicação, sendo assim, no diretório `nomeaplicacao-backend`.
 
+```java
+public class TarefaRN extends TutorialBaseRN {
+	@RegraDeNegocio(autor = "Autor", codigo = "SEUCODIGO01", ordem = 1, fluxo = Constantes.FLUXO.GRAVAR, momentoDeExecucao = MomentoDeExecucao.ANTES)
+	public void regraDescricao(TarefaVO tarefa) {
+		
+		Map<String, String> erros = new LinkedHashMap<String, String>();
+		
+		if (tarefa.getDescricao().length() < 3)
+			erros.put("descricao", "A descrição deve conter no minímo 3 caracteres!");
+		
+		if (!erros.isEmpty())
+			throw new ViolacaoDeRegraEx(erros);
+	
+	}
+	
+	@RegraDeNegocio(autor = "Autor", codigo = "SEUCODIGO02", ordem = 1, fluxo = Constantes.FLUXO.GRAVAR, momentoDeExecucao = MomentoDeExecucao.ANTES)
+	public void regraDatas(TarefaVO tarefa) {
 
+		Map<String, String> erros = new LinkedHashMap<String, String>();
+		
+		if (tarefa.getDataInicial().compareTo(tarefa.getDataFinal()) > 0) {
+			erros.put("dataInicial", "A data inicial não pode ser maior que a data final!");
+			erros.put("dataFinal", "A data final não pode ser menor que a data inicial!");
+		}
+		
+		if (!erros.isEmpty()) 
+			throw new ViolacaoDeRegraEx(erros);
+	}
+}
+```
  
 
 
