@@ -180,10 +180,18 @@ Para listar os valores de uma enumeração num Bandbox basta vincular o atributo
 
 ### Propriedades
 
-| Nome | Descrição | Valor | Exemplo |
-| --- | --- | --- | ---|
-| labelValorList | Define quais atributos do objeto serão exibidos no componente ao ser expandido. | Caso não seja especificado o `toString()` do objeto será exibido.  | `labelValorList="MeuTitulo:atributoObjeto"`
-| upperCase | Define se os valores serão exibidos em caixa alta.  | Recebe um **boolean**.  Defina `true` para forçar caixa alta. Padrão `?` ||
-| abrirPopUp | Define o popup a ser aberto ao clicar no ícone | Recebe uma "String" com o nome ||
+| Nome    | Descrição | Valores |
+| ------- | --------- | ------- |
+| labelValorList | Define quais atributos do objeto serão exibidos no componente ao ser expandido. | Por padrão, quando não especificado o `toString()` do objeto será exibido. [Exemplos](#). |
+| upperCase | Define se os valores serão exibidos em caixa alta.  | Recebe um **boolean**.  Defina `true` para forçar caixa alta. Padrão `?` |
+| abrirPopUp | Define o popup a ser aberto ao clicar no ícone | Recebe uma "String" com o nome |
 
+#### Exemplos
+
+```xml
+<bandboxbind
+		nomeDoObjeto="classecontrole.objetoAtual.tarefa"
+		labelValorList="Id:id; Tarefa:descricao;">
+</bandboxbind>
+```
 
