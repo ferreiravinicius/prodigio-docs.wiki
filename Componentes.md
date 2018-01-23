@@ -156,3 +156,25 @@ Apenas uma aba é exibida por vez e é útil quando uma interface possuí muitos
 </tabbox>
 ```
 
+## Componente BandBoxBind
+
+![BandBoxBind](./imagens/componentes/bandboxbind-enum.png)
+
+#### Listando Valores de um Enum
+
+**Requisitos**
+- Um tipo [Enum](#) criado no domínio da aplicação
+- Um atributo na classe Entidade com o tipo do Enum
+
+Para listar os valores de uma enumeração num Bandbox basta vincular o atributo do tipo `Enum`, na classe entidade, a propriedade `nomeDoObjeto` do componente. 
+
+```xml
+<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEnum"></bandboxbind>
+```
+
+#### Propriedades
+
+| Nome		| Descrição | Valor |
+| --------- | --------- | ------- |
+| upperCase | Define se os valores serão exibidos em caixa alta.  | Recebe um **boolean**.  Defina `true` para forçar caixa alta. Padrão `?` |
+| abrirPopUp | Define o popup a ser aberto ao clicar no ícone | Recebe uma "String" com o nome |
