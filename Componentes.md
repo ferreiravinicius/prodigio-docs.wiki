@@ -160,7 +160,7 @@ Apenas uma aba é exibida por vez e é útil quando uma interface possuí muitos
 
 ![BandBoxBind](./imagens/componentes/bandboxbind-enum.png)
 
-1. Listando Valores de um Enum
+### Listando Valores de um Enum
 
 **Requisitos**
 - Um tipo [Enum](#) criado no domínio da aplicação
@@ -172,7 +172,9 @@ Para listar os valores de uma enumeração num Bandbox basta vincular o atributo
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEnum"></bandboxbind>
 ```
 
-2. Listando Valores de um Objeto
+### Listando Valores de um Objeto
+
+Para listar os registros de uma entidade num Bandbox basta vincular um objeto da entidade à propriedade `nomeDoObjeto` do componente. 
 
 ```xml
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEntidade"></bandboxbind>
@@ -182,14 +184,15 @@ Para listar os valores de uma enumeração num Bandbox basta vincular o atributo
 
 | Nome    | Descrição | Valores |
 | ------- | --------- | ------- |
-| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#). |
-| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#). |
+| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
+| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
 | upperCase | Define se os valores serão exibidos em caixa alta.  | Recebe um **boolean**.  Defina `true` para forçar caixa alta. Padrão `?` |
 | abrirPopUp | Define o popup a ser aberto ao clicar no ícone | Recebe uma "String" com o nome |
 
-#### Exemplos
+### Exemplos
 
-Exemplo<sup>1</sup>: listagem de "fabricantes" na interface de "veiculo" utilizando bandboxbind. 
+##### Bandbox simples 
+Listagem de "fabricantes" na interface de "veiculo" utilizando bandboxbind. 
 
 **VeiculoVO.class**
 ```java
@@ -197,15 +200,16 @@ Exemplo<sup>1</sup>: listagem de "fabricantes" na interface de "veiculo" utiliza
 public class VeiculoVO extends TutorialBaseVO {
 
 	private FabricanteVO fabricante;
+	private String nome;
 	
 	@ManyToOne
 	public FabricanteVO getFabricante() {
 		return fabricante;
 	}
-	
 	//Ocultando demais atributos, getters e setters para brevidade
+}
 ```
-<sup><sup>1</sup>Criando a relação de muitos-para-um para unidirecional para fins de exemplo.</sup>
+<sup><sup>NOTA</sup> Foi criado uma relação de muitos-para-um unidirecional para fins de exemplo.</sup>
 
 
 **FabricanteVO.class**
@@ -217,7 +221,8 @@ public class FabricanteVO extends TutorialBaseVO {
 	private String nome;
 	private String abreviacao;
 	
-	//Ocultando demais atributos, getters e setters para brevidade
+	//Ocultando getters e setters para brevidade
+}
 ```
 
 **Veiculo.zul**
@@ -230,6 +235,6 @@ public class FabricanteVO extends TutorialBaseVO {
 <!-- Ocultando demais componentes para brevidade  -->
 ```
 
-E o resultado após popular os fabricantes com dados de exemplo a seguir
+E o resultado após popular os fabricantes nos fornece algo como a imagem abaixo.
 
 ![BandBoxBind com Objeto](./imagens/componentes/bandboxbind-objeto.png)
