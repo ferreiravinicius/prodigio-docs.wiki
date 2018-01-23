@@ -182,17 +182,54 @@ Para listar os valores de uma enumeração num Bandbox basta vincular o atributo
 
 | Nome    | Descrição | Valores |
 | ------- | --------- | ------- |
-| labelValorList | Define quais atributos do objeto serão exibidos no componente ao ser expandido. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#). |
-| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido na caixa de texto depois de selecionado. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#). |
+| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#). |
+| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#). |
 | upperCase | Define se os valores serão exibidos em caixa alta.  | Recebe um **boolean**.  Defina `true` para forçar caixa alta. Padrão `?` |
 | abrirPopUp | Define o popup a ser aberto ao clicar no ícone | Recebe uma "String" com o nome |
 
 #### Exemplos
 
-```xml
-<bandboxbind
-		nomeDoObjeto="classecontrole.objetoAtual.tarefa"
-		labelValorList="Id:id; Tarefa:descricao;">
-</bandboxbind>
+Exemplo<sup>1</sup>: listagem de "fabricantes" na interface de "veiculo" utilizando bandboxbind. 
+
+**VeiculoVO.class**
+```java
+@Entity
+public class VeiculoVO extends TutorialBaseVO {
+
+	private FabricanteVO fabricante;
+	
+	@ManyToOne
+	public FabricanteVO getFabricante() {
+		return fabricante;
+	}
+	
+	//Ocultando demais atributos, getters e setters para brevidade
+```
+<sup><sup>1</sup>Criando a relação de muitos-para-um para unidirecional para fins de exemplo.</sup>
+
+
+**FabricanteVO.class**
+```java
+@Entity
+@Lookup
+public class FabricanteVO extends TutorialBaseVO { 
+	
+	private String nome;
+	private String abreviacao;
+	
+	//Ocultando demais atributos, getters e setters para brevidade
 ```
 
+**Veiculo.zul**
+```xml
+<bandboxbind
+	nomeDoObjeto="classecontrole.objetoAtual.fabricante"
+	labelValorList="Marca:abreviacao; Nome:nome"
+	atributoQueSeraVisualizado="abreviacao">
+</bandboxbind>
+<!-- Ocultando demais componentes para brevidade  -->
+```
+
+E o resultado após popular os fabricantes com dados de exemplo a seguir
+
+![BandBoxBind com Objeto](./imagens/componentes/bandboxbind-objeto.png)
