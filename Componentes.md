@@ -184,10 +184,14 @@ Para listar os registros de uma entidade num Bandbox basta vincular um objeto da
 
 | Nome    | Descrição | Valores |
 | ------- | --------- | ------- |
-| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
-| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
-| upperCase | Define se os valores serão exibidos em caixa alta.  | Recebe um **boolean**.  Defina `true` para forçar caixa alta. Padrão `?` |
-| abrirPopUp | Define o popup a ser aberto ao clicar no ícone | Recebe uma "String" com o nome |
+| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
+| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
+| upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true` |
+| identificador| Define um identificador único ao bandbox necessário quando acontece interação com outro componente. | `String` |
+| abrirPopUp | Lorem ipsum sit amet | Recebe uma `String` |
+| atribuicaoAutomatica | Lorem ipsum sit amet | Recebe uma `String` |
+| atualizarComponentes | Lorem ipsum sit amet | `Boolean` |
+| componentDependido | Lorem ipsum sit amet | `String` |
 
 ### Exemplos
 
