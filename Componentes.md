@@ -187,8 +187,8 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 
 | Nome    | Descrição | Valores |
 | ------- | --------- | ------- |
-| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplo](#bandbox-simples). |
-| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplo](#bandbox-simples). |
+| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` no modelo `MeuTitulo:nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
+| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento que já estiver selecionado, na caixa de texto. | `String` no modelo `nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
 | upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true`. |
 | identificador| Define um identificador único ao bandbox necessário quando acontece interação com outro componente. | `String` |
 | abrirPopUp | Lorem ipsum sit amet | `String` |
