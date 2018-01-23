@@ -302,6 +302,6 @@ public class TarefaRN extends TutorialBaseRN {
 }
 ```
  
-Utilizamos a [anotação `@RegraDeNegocio`[(regra-de-negocios] para definir que o método seguinte é uma regra e para setar algumas configurações de como e quando a regra vai ser aplicada.
+Utilizamos a [anotação `@RegraDeNegocio`](regra-de-negocios] para definir que o método seguinte é uma regra e para setar algumas configurações de como e quando a regra vai ser aplicada.
 
 
