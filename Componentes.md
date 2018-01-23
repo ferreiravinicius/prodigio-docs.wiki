@@ -162,15 +162,13 @@ Apenas uma aba é exibida por vez e é útil quando uma interface possuí muitos
 
 ### Listando Valores de um Enum
 
-**Requisitos**
-- Um tipo [Enum](#) criado no domínio da aplicação
-- Um atributo na classe Entidade com o tipo do Enum
-
 Para listar os valores de uma enumeração num Bandbox basta vincular o atributo do tipo `Enum`, na classe entidade, a propriedade `nomeDoObjeto` do componente. 
 
 ```xml
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEnum"></bandboxbind>
 ```
+
+---
 
 ### Listando Valores de um Objeto
 
@@ -180,18 +178,25 @@ Para listar os registros de uma entidade num Bandbox basta vincular um objeto da
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEntidade"></bandboxbind>
 ```
 
+---
+
 ### Propriedades
+
+Detalhamento das propriedades que podem ser utilizadas em um componente do tipo `bandboxbind`.
+
 
 | Nome    | Descrição | Valores |
 | ------- | --------- | ------- |
-| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
-| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplos](#bandbox-simples). |
-| upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true` |
+| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplo](#bandbox-simples). |
+| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento selecionado, na caixa de texto. | `String` Por padrão o `toString()` do objeto será exibido. [Exemplo](#bandbox-simples). |
+| upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true`. |
 | identificador| Define um identificador único ao bandbox necessário quando acontece interação com outro componente. | `String` |
-| abrirPopUp | Lorem ipsum sit amet | Recebe uma `String` |
-| atribuicaoAutomatica | Lorem ipsum sit amet | Recebe uma `String` |
+| abrirPopUp | Lorem ipsum sit amet | `String` |
+| atribuicaoAutomatica | Lorem ipsum sit amet | `String` |
 | atualizarComponentes | Lorem ipsum sit amet | `Boolean` |
 | componentDependido | Lorem ipsum sit amet | `String` |
+
+---
 
 ### Exemplos
 
