@@ -18,8 +18,15 @@ Por exemplo, um campo para digitar o "nome" em uma entidade "funcionário".
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
 	- `id` vincula um objeto ao componente especificando o **nome do atributo**.
 
-- Propriedades 
-	- `type` se setado como **password** os caracteres serão substituídor por asteríscos.
+---
+
+### Propriedades
+| Nome | Descrição | Valores |
+| ---- | --------- | ------- |
+| upper | Define se o texto sera convertido para caixa alta. | `Boolean`. Padrão `true`. |
+| validarCampo | Define se o campo será validado pelas regras de negócio | `Boolean`. Padrão `true`. |
+| type | Se setado como *password* os caracteres não podem ser vistos e são substituídos por asteríscos. | `String` |
+
 	
 **Exemplos**
 ```xml
@@ -35,6 +42,7 @@ ou
 	id="atributoDoObjetoNaClasseDominio">
 </textboxbind>
 ```
+
 
 
 ## Componente DateBoxBind
@@ -190,11 +198,12 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 | labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` no modelo `MeuTitulo:nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
 | atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento que já estiver selecionado, na caixa de texto. | `String` no modelo `nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
 | upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true`. |
-| identificador| Define um identificador único ao bandbox necessário quando acontece interação com outro componente. | `String` |
+| identificador | Define um identificador único ao componente no escopo que ele se encontra. Similar ao `id` porem permite mais de um identificador por escopo. Utilizado quando existe dependência de componentes. | `String` |
 | abrirPopUp | Lorem ipsum sit amet | `String` |
 | atribuicaoAutomatica | Lorem ipsum sit amet | `String` |
 | atualizarComponentes | Lorem ipsum sit amet | `Boolean` |
 | componentDependido | Lorem ipsum sit amet | `String` |
+| dependeDoComponente | Seta o identificador do componente o qual este possui dependência. | `String` com o `identificador` do outro componente. |
 
 ---
 
