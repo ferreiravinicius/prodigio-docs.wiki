@@ -202,14 +202,15 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 | abrirPopUp | Lorem ipsum sit amet | `String` |
 | atribuicaoAutomatica | Lorem ipsum sit amet | `String` |
 | atualizarComponentes | Lorem ipsum sit amet | `Boolean` |
-| componentDependido | Lorem ipsum sit amet | `String` |
-| dependeDoComponente | Seta o identificador do componente o qual este possui dependência. | `String` com o `identificador` do outro componente. |
+| componentDependido | Lorem ipsum sit amet. | `String` com o `identificador` do outro componente. |
+| dependeDoComponente | Seta o identificador de algum outro componente do qual possui relação dependência. | `String` com o `identificador` do outro componente. |
+| metodoFiltro | Define o nome do método a ser chamado no Controller para filtrar a listagem de resultados no componente. | `String` com o nome do método. |
 
 ---
 
 ### Exemplos
 
-##### Bandbox simples 
+##### Bandboxbind simples listando entidade
 Listagem de "fabricantes" na interface de "veiculo" utilizando bandboxbind. 
 
 **VeiculoVO.class**
@@ -250,9 +251,87 @@ public class FabricanteVO extends TutorialBaseVO {
 	labelValorList="Marca:abreviacao; Nome:nome"
 	atributoQueSeraVisualizado="abreviacao">
 </bandboxbind>
-<!-- Ocultando demais componentes para brevidade  -->
+<!-- Demais componentes ocultados para brevidade -->
 ```
 
 E o resultado após popular os fabricantes nos fornece algo como a imagem abaixo.
 
 ![BandBoxBind com Objeto](./imagens/componentes/bandboxbind-objeto.png)
+
+##### Bandboxbind aninhado com dependência
+
+Criamos os métodos responsáveis por filtrar os resultados no nosso banbox (baseado no selecionado).
+
+<sup>**FuncionarioCtr.class**</sup>
+```java
+	public List<EstadoVO> filtrarEstado(Bandboxbind box) {
+
+		List<EstadoVO> retorno = new ArrayList<EstadoVO>();
+
+		Bandboxbind componenteDependido = (Bandboxbind) ProHelperView
+				.recuperaBandboxParaAninhar(getWindowAtual(),
+						box.getDependeDoComponente());
+		PaisVO pais = (PaisVO) componenteDependido.getObject();
+
+		if (pais != null)
+			retorno.addAll(pais.getEstados());
+
+		return retorno;
+	}
+
+
+	public List<CidadeVO> filtrarCidade(Bandboxbind box) {
+
+		List<CidadeVO> retorno = new ArrayList<CidadeVO>();
+
+		Bandboxbind componenteDependido = (Bandboxbind) ProHelperView
+				.recuperaBandboxParaAninhar(getWindowAtual(),
+						box.getDependeDoComponente());
+		EstadoVO estado = (EstadoVO) componenteDependido.getObject();
+
+		if (estado != null)
+			retorno.addAll(estado.getCidades());
+
+		return retorno;
+	}
+```
+
+Sobrescrevemos o método `antesAtualizaObjetoAtual` para que os campos correspondentes ao *País* e *Estado* sejam preenchidos com os dados que temos no objeto *Cidade* da nossa entidade *FuncionarioEndereco*.
+
+<sup>**FuncionarioCtr.class**</sup>
+```java
+	@Override
+	protected void antesAtualizaObjetoAtual(Object objetoAtual) {
+		super.antesAtualizaObjetoAtual(objetoAtual);
+		
+		EstadoVO estado = getObjetoAtual().getEndereco().getCidade().getEstado();
+		setEstado(estado);
+	}
+```
+
+<sup>**Funcionario.zul**</sup>
+```xml
+	<label value="Pais" />
+	<bandboxbind
+		nomeDoObjeto="classecontrole.estado.pais"
+		labelValorList="Nome:nome; UF:abreviacao"
+		atributoQueSeraVisualizado="nome" identificador="pais">
+	</bandboxbind>
+
+	<label value="Estado" />
+	<bandboxbind
+		nomeDoObjeto="classecontrole.estado"
+		labelValorList="Nome:nome; UF:abreviacao"
+		atributoQueSeraVisualizado="nome" identificador="estado"
+		dependeDoComponente="pais" metodoFiltro="filtrarEstado">
+	</bandboxbind>
+
+	<label value="Cidade" />
+	<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.endereco.cidade"
+		labelValorList="Nome:nome; UF:abreviacao"
+		atributoQueSeraVisualizado="nome" dependeDoComponente="estado"
+		metodoFiltro="filtrarCidade">
+	</bandboxbind>
+	
+	<!-- Demais componentes ocultados para brevidade -->
+```
