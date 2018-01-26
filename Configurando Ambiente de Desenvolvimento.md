@@ -155,16 +155,16 @@ Uma estrutura de arquivos similar a imagem abaixo ira ser criada na view `Projec
 
 ### Atualizando Dependências
 
-Verifique se o projeto está configurado com a versão mais recente do Prodigio, para isso abra o arquivo de configuração do Maven na pasta principal com o nome do projeto, em `*nomeprojeto* > pom.xml` e certifique-se de que esteja usando a versão mais recente. 
+Verifique se o projeto está configurado com a versão mais recente do Prodigio, para isso abra o arquivo de configuração do Maven na pasta principal com o nome do projeto, em `nomeprojeto > pom.xml` e certifique-se de que esteja usando a versão mais recente. 
 
 ```xml
 ...
 <version.prodigio>8.1.001-SNAPSHOT</version.prodigio>
 ...
 ```
-<sup><sup>NOTA<sup> Até a publicação deste, a versão mais recente é a 8.1.001-SNAPSHOT.</sup>
+<sup><sup>NOTA</sup> Até a publicação deste, a versão mais recente é a 8.1.001-SNAPSHOT.</sup>
 
-Em seguida, para atualizar as dependências selecione os diretórios do projeto, na view `Project Explorer` do Eclipse, clique com o botão direito sobre eles e selecione `Maven > Update Project` (atalho `ALT + F5`). Marque a opção `Force Update of Snapshots/Releases`, selecione todas as pastas do projeto e pressione `OK`.
+Em seguida, selecione os diretórios do projeto na view `Project Explorer` do Eclipse, clique com o botão direito sobre eles e selecione `Maven > Update Project` (atalho `ALT + F5`). Marque a opção `Force Update of Snapshots/Releases`, selecione todas as pastas do projeto e pressione `OK`.
 
 ![Atualizando Dependências](./imagens/configurando-ambiente/prodigio/3-atualiza-dependencias.png)
 
