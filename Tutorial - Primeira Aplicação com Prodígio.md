@@ -31,7 +31,9 @@ Para criar uma entidade, clique com o botão direito sobre o diretório `tutoria
 Certifique-se de que os campos estão preenchidos conforme ilustrado abaixo.
 
 **Entidade Tarefa**
-![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)
+
+![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)  
+
 <sup><sup>PS</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
 
 Uma vez com a classe gerada, herde de `ProVO` e crie os atributos conforme o código abaixo.
@@ -213,7 +215,7 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 						nomeDoObjeto="classecontrole.objetoAtual.descricao">
 					</textboxbind>
 
-					<label value="Data Inical " />
+					<label value="Data Inicial " />
 					<dateboxbind
 						nomeDoObjeto="classecontrole.objetoAtual.dataInicial">
 					</dateboxbind>
@@ -222,6 +224,7 @@ Um arquivo `.zul` em branco será gerado, nele insira o código a seguir.
 					<dateboxbind
 						nomeDoObjeto="classecontrole.objetoAtual.dataFinal">
 					</dateboxbind>
+					
 				</vbox>
 			</tablechildren>
 		</tablelayout>
