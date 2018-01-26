@@ -95,8 +95,8 @@ public class TarefaVO extends ProVO {
 }
 ```
 
-Ceritifique-se de que as classes estão sendo apropriadamente especificadas no arquivo de [configuração do Hibernate](configurando-ambiente-de-desenvolvimento#configurando-o-arquivo-de-persistencia) para que o mesmo faça o mapeamento objeto-relacional das entidades.  
-Pressione `Ctrl + Shift + R` e abra o arquivo `persistence.xml` e adicione as entidades.
+Ceritifique-se de que as classes estão sendo apropriadamente especificadas no arquivo de [configuração do Hibernate](configurando-ambiente-de-desenvolvimento#configurando-o-arquivo-de-persistencia) para que o mesmo faça o mapeamento das entidades no banco de dados.  
+Para isso, pressione `Ctrl + Shift + R`, abra o arquivo `persistence.xml` e adicione as entidades.
 
 ```xml
 ...
@@ -113,7 +113,8 @@ Pressione `Ctrl + Shift + R` e abra o arquivo `persistence.xml` e adicione as en
 
 ### Criando o Controller
 
-Um Controller [TODO]
+Um Controller é uma classe de controle do padrão MVC relativo a um processo elementar (caso de uso ou conceito de domínio).  
+Tem a função de atualizar a interface gráfica e lidar com dados dos modelos. 
 
 **Regras de Nomenclatura**  
 > Os *Controllers* devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
