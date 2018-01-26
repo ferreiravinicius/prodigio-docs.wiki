@@ -19,21 +19,20 @@ Neste artigo nomearemos o projeto como `tutorial`.
 ### Criando uma Entidade
 
 Uma Entidade é a representação de uma classe do domínio. Normalmente é a classe que representa um objeto que sera persistido.  
-Nesta etapa iremos criar uma entidade para "Tarefas".
+Nesta etapa iremos criar uma Entidade para "Tarefas".
 
 **Regras de Nomenclatura**  
-> As entidades devem iniciar com **letra maiúscula** e ter o sufixo **VO**. 
-> Por exemplo, uma entidade que representa um "funcionáio" deve ser ser nomeada `FuncionarioVO`.  
+> As entidades devem iniciar com **letra maiúscula** e ter o sufixo **VO**.   
 
 **Importante**
-> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `nomeaplicacao-domain`.
+> As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `tutorial-domain`.
 
-Para criar uma entidade, clique com o botão direito sobre o diretório `tutorial-domain` e pressione `New > Class`.  
-Certifique-se de que os campos estão preenchidos conforme imagem abaixo e pressione `Finish`.
+Para criar uma entidade, clique com o botão direito sobre o diretório `tutorial-domain`, selecione `New > Class` e pressione `Finish`.  
+Certifique-se de que os campos estão preenchidos conforme ilustrado abaixo.
 
+**Entidade Tarefa**
 ![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)
-
-<sup><sup>1</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` </sup>
+<sup><sup>PS</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
 
 Uma vez com a classe gerada, herde de `ProVO` e crie os atributos conforme o código abaixo.
 
@@ -56,19 +55,16 @@ public class TarefaVO extends ProVO {
 
 	private static final long serialVersionUID = -4314992947793025006L;
 
-	private Long id;
 	private String descricao;
 	private Date dataInicial;
 	private Date dataFinal;
 	
+	@Override
 	@Id
-	@GeneratedValue(strategy=GenerationType.SEQUENCE)
+	@SequenceGenerator(name = "sq_tarefa", sequenceName = "sq_tarefa", allocationSize = 1)
+	@GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "sq_tarefa")
 	public Long getId() {
-		return id;
-	}
-	
-	public void setId(Long id) {
-		this.id = id;
+		return super.getId();
 	}
 	
 	public String getDescricao() {
@@ -97,13 +93,28 @@ public class TarefaVO extends ProVO {
 }
 ```
 
+Ceritifique-se de que as classes estão sendo apropriadamente especificadas no arquivo de [configuração do Hibernate](configurando-ambiente-de-desenvolvimento#configurando-o-arquivo-de-persistencia) para que o mesmo faça o mapeamento objeto-relacional das entidades.  
+Pressione `Ctrl + Shift + R` e abra o arquivo `persistence.xml` e adicione as entidades.
+
+```xml
+...
+<persistence-unit name="tutorial-ds" transaction-type="RESOURCE_LOCAL">
+	<provider>org.hibernate.ejb.HibernatePersistence</provider>
+	<non-jta-data-source>java:/tarefas-ds</non-jta-data-source>
+		
+	<!--ENTIDADES PRODIGIO-->
+	<class>br.gov.prodemge.prodigio.tutorial.entidades.tarefa.TarefaVO</class>
+	
+	<!-- Demais tags ocultadas para brevidade -->
+...
+```
+
 ### Criando o Controller
 
 Um Controller [TODO]
 
 **Regras de Nomenclatura**  
 > Os *Controllers* devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
-> Por exemplo, um *controller* para a entidade "funcionáio" deve ser ser nomeada `FuncionarioCtr`.  
 
 **Importante**
 > Os *controllers* devem ser **obrigatoriamente** criados no **frontend** da aplicação, sendo assim, no diretório `nomeaplicacao-frontend`.
@@ -112,8 +123,7 @@ Para criar um *controller*, clique com o botão direito sobre o diretório `tuto
 Em seguida preencha os campos conforme imagem abaixo.
 
 ![Novo Controller](./imagens/tutorial-rapido/6-novo-controller.png)
-
-<sup><sup>1</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa`</sup>
+<sup><sup>PS</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
 
 Uma vez com a classe gerada, herde de `ProCtr<TarefaVO>` e sobescreva o método `doAfterCompose()` conforme o código abaixo. 
 
@@ -136,24 +146,24 @@ public class TarefaCtr extends ProCtr<TarefaVO> {
 }
 ```
 
-<sup><sup>1</sup>O método sobrescrito `doAfterCompose()` executa algum código após renderizar os componentes na página.</sup>
+<sup><sup>PS</sup>O método sobrescrito `doAfterCompose()` é invocado após renderizar os componentes na página.</sup>
 
 ### Criando a Zul
 
 Os arquivos com extensão `.zul` são as telas da aplicação, que utilizam as tecnologias do [ZK](https://www.zkoss.org), que é um framework para criação de interfaces gráficas baseadas em componentes.  
 
 **Regras de Nomenclatura**
-> Os nomes das interfaces devem ser em **minúsculas** e sem prefixo ou sufixo.
-> Por exemplo, uma *zul* para "funcionário" devera ser nomeada `funcionario.zul`.
+> As interfaces devem iniciar com **letra maiúscula**.
 
 **Importante**
-> As *zuls* devem ser criadas no **frontend** da aplicação.
+> As *zuls* devem ser criadas no **frontend** da aplicação, sendo assim, no diretório `tutorial-frontend`.
+> Os arquivos são criados em pastas específicas com nomenclatura respectivas às entidade ao qual a interface faz referencia, no diretório `visao`.
 
-Para criar uma *zul*, clique com o botão direito sobre o diretório `/tutorial-frontend/src/main/webapp/br/gov/prodemge/prodigio/tutorial/visao` e selecione `New > Folder` e então crie uma subpasta com o nome de `tarefa`.
+Para criar uma *zul*, clique com o botão direito sobre o diretório `/tutorial-frontend/src/main/webapp/br/gov/prodemge/prodigio/tutorial/visao` e selecione `New > Folder` e então crie uma subpasta com o nome da nossa entidade `tarefa`.
 
 ![Criando a pasta da Zul](./imagens/tutorial-rapido/7-new-folder.png)
 
-Uma vez com o diretório criado, clique com o botão direito sobre ele, selecione `New > File`, nomeie o novo arquivo como `tarefa.zul` e clique em `Finish`.
+Uma vez com o diretório criado, clique com o botão direito sobre o mesmo, selecione `New > File`, nomeie o novo arquivo como `Tarefa.zul` e clique em `Finish`.
 
 ![Criando a Zul](./imagens/tutorial-rapido/8-nova-zul.png)
 

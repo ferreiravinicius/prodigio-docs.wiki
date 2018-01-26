@@ -12,6 +12,7 @@
 	- [Instalando Plugins e Wizards](#instalando-plugins-e-wizards)
 	- [Criando o Projeto](#criando-o-projeto)
 	- [Atualizando Dependências](#atualizando-dependencias)
+	- [Configurando o Arquivo de Persistência (datasource)](#configurando-o-arquivo-de-persistencia)
 
 
 # Maven
@@ -67,6 +68,8 @@ Na view `Servers` do Eclipse Luna abra o arquivo de configuração do servidor e
 
 Na tag `datasource`, nas propriedades `jndi-name` e `pool-name` troque "*NOMEAPLICACAO*" pelo nome da sua aplicação.  
 Na tag `connection-url` troque "*NOMEBANCODEDADOS*" pelo nome que sera dado ao banco de dados.
+
+O nome utilizado nas propriedades do `datasource` devem ser o **mesmo** configurado no arquivo de [configuração de persistência do projeto](#configurando-o-arquivo-de-persistencia).
 
 ```xml
 ...
@@ -171,3 +174,15 @@ Em seguida, selecione os diretórios do projeto na view `Project Explorer` do Ec
 Agora basta aguardar o processo de atualização das dependências e construção do workspace.  
 Uma vez com o projeto criado e com as dependências atualizadas prossiga [adicionando o projeto ao servidor do Jboss](#adicionando-o-projeto-ao-servidor).
 
+### Configurando o Arquivo de Persistência 
+
+Para que ocorra o mapeamento objeto-relacional com o banco de dados é necessário configurar o Hibernate.  
+Pressione `Ctrl + Shift + R` e abra o arquivo `persistence.xml`, como padrão localizado em `tutorial-backend/src/main/resources/META-INF`.
+
+Na tag `non-jta-data-source` altere o "*NOMEAPLICACAO*" pelo nome da sua aplicação e certifique de que foi utilizado o mesmo *datasource* na [configuração do Jboss](#configurando-o-servidor-e-conexoes).
+
+```xml 
+...
+<non-jta-data-source>java:/NOMEAPLICACAO-ds</non-jta-data-source>
+...
+```
