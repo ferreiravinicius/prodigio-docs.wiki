@@ -169,5 +169,5 @@ Em seguida, selecione os diretórios do projeto na view `Project Explorer` do Ec
 ![Atualizando Dependências](./imagens/configurando-ambiente/prodigio/3-atualiza-dependencias.png)
 
 Agora basta aguardar o processo de atualização das dependências e construção do workspace.  
-Uma vez com o projeto criado prossiga [adicionando o projeto ao servidor do Jboss](#adicionando-o-projeto-ao-servidor).
+Uma vez com o projeto criado e com as dependências atualizadas prossiga [adicionando o projeto ao servidor do Jboss](#adicionando-o-projeto-ao-servidor).
 

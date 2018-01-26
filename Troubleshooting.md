@@ -14,3 +14,10 @@ Sete a configuração `disable-event-thread` para false.
 <disable-event-thread>false</disable-event-thread>
 ...
 ```
+
+## Erro "Builders Order Problem"
+
+![Problema com Ordem de Build](./imagens/troubleshooting/x-builders-order.png)
+
+Na view `Markers` do Eclipse, pressione com o botão direito no erro, clique em `Quick Fix` ou atalho `Ctrl + 1`, seleciona `Change Order of Builders` e pressione `Finish`.
+ 
