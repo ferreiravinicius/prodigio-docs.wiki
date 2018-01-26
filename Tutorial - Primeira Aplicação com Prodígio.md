@@ -1,7 +1,6 @@
 
 - [Introdução](#introdução)
-- [Criando o Projeto](#criando-novo-projeto)
-- [Verificando Dependências](#verificando-dependencias)
+- [Iniciando o Projeto](#iniciando-com-o-projeto)
 - [Criando Entidade](#criando-uma-entidade)
 - [Criando Controller](#criando-o-controller)
 - [Criando Interface (zul)](#criando-a-zul)
@@ -12,32 +11,10 @@ Este tutorial tem como objetivo introduzir os conceitos iniciais e essenciais pa
 Abordaremos como criar Entidades, Controllers, Interfaces e Regras de Negócio.
 Utilizaremos um caso de uso simples, que consiste apenas em uma entidade que registra tarefas, com descrição e datas.
 
-### Criando Novo Projeto
+### Iniciando com o Projeto
 
-No Eclipse Luna pressione `Ctrl + N` para criar um novo projeto e selecione `Proddígio Wizards > Novo Projeto`.
-
-![Criando Novo Projeto](./imagens/tutorial-rapido/1-novo-projeto.png) 
-
-No campo `Project name` digite um nome para sua aplicação e clique em `Finish`.  
-Neste tutorial iremos nomear o projeto como `tutorial` e partiremos do princípio de que você esteja fazendo o mesmo.
-
-![Configurando Novo Projeto](./imagens/tutorial-rapido/2-novo-projeto-config.png)
-
-### Verificando Dependências
-
-Verifique se o projeto está configurado com a versão mais recente do Prodigio, para isso abra o arquivo de configuração do Maven na pasta principal, em `tutorial > pom.xml`. 
-
-```xml
-...
-<version.prodigio>8.1.001-SNAPSHOT</version.prodigio>
-...
-```
-
-Em seguida, para atualizar as dependências selecione os diretórios do projeto, no `Project Explorer` do Eclipse, clique com o botão direito sobre eles e selecione `Maven > Update Project` (atalho `ALT + F5`). Marque a opção `Force Update of Snapshots/Releases`, selecione todas as pastas do projeto e pressione `OK`.
-
-![Atualizando Dependências](./imagens/tutorial-rapido/3-atualiza-dependencias.png)
-
-Agora basta aguardar o processo de atualização das dependências.
+Para iniciar com o desenvolvimento deste tutorial [configure o ambiente de desenvolvimento](configurando-ambiente-de-desenvolvimento) e [crie um novo projeto Prodigio](configurando-ambiente-de-desenvolvimento#projeto-prodigio).  
+Neste artigo nomearemos o projeto como `tutorial`.
 
 ### Criando uma Entidade
 
