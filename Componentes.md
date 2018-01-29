@@ -371,7 +371,7 @@ Este componente é um *container* usado para agrupar e exibir componentes em uma
 </internalwindow>
 ```
 
-No exemplo acima, utilizamos a propriedade `onClick` associada com o método do ZK `getNextSibling()` para retornar a `internalwindow` que vem logo após o botão e, em seguida, abrir o modal com o método `doModal()`. 
+No exemplo acima, utilizamos a propriedade `onClick` associada com o método do ZK `[getNextSibling()]("https://www.zkoss.org/javadoc/7.0.2/zk/org/zkoss/zk/ui/Component.html#getNextSibling()")` para retornar a `internalwindow` que vem logo após o botão e, em seguida, abrir o modal com o método `doModal()`. 
 
 ---
 
