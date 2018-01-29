@@ -5,10 +5,10 @@
 	- [CepBoxBind](#componente-cepboxbind)
 	- [MoneyBoxBind](#componente-moneyboxbind)
 	- [TelefoneBoxBind](#componente-telefoneboxbind)
-	- [Componente BandBoxBind](#componente-bandboxbind)
+	- [BandBoxBind](#componente-bandboxbind)
 2. Containers
-	- [Componente Tabbox](#componente-tabbox)
-	- [Componente InternalWindow](#componente-internalWindow)
+	- [Tabbox](#componente-tabbox)
+	- [InternalWindow](#componente-internalWindow)
 
 ## Componente TextBoxBind
 
