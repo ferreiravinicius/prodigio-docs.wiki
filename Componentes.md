@@ -2,11 +2,13 @@
 	- [TextBoxBind](#componente-textboxbind)
 	- [DateBoxBind](#componente-dateboxbind)
 	- [CpfBoxBind](#componente-cpfboxbind)
-	- [CepBoxBind] (#componente-cepboxbind)
+	- [CepBoxBind](#componente-cepboxbind)
 	- [MoneyBoxBind](#componente-moneyboxbind)
 	- [TelefoneBoxBind](#componente-telefoneboxbind)
+	- [Componente BandBoxBind](#componente-bandboxbind)
 2. Containers
-	- [F]
+	- [Componente Tabbox](#componente-tabbox)
+	- [Componente InternalWindow](#componente-internalWindow)
 
 ## Componente TextBoxBind
 
@@ -149,31 +151,6 @@ Este componente é uma **caixa de texto** com máscara de telefone. Recebe valor
 <telefoneboxbind 
 	nomeDoObjeto="classecontrole.objetoAtual.atributoTelefone">
 </telefoneboxbind>
-```
-  
-## Componente Tabbox
-
-![Tabbox](./imagens/componentes/tabbox.png)
-
-Este componente é um *container* usado para agrupar componentes em abas separadas.  
-Apenas uma aba é exibida por vez e é útil quando uma interface possuí muitos componentes e precisa de organização.
-
-**Exemplo**
-```xml
-<tabbox>
-	<tabs>
-		<tab label="Primeira Aba" />
-		<tab label="Segunda Aba" />
-	</tabs>
-	<tabpanels>
-		<tabpanel>
-			//Conteúdo da primeira aba
-		</tabpanel>
-		<tabpanel>
-			//Conteúdo da segunda aba
-		</tabpanel>
-	</tabpanels>
-</tabbox>
 ```
 
 ## Componente BandBoxBind
@@ -348,6 +325,31 @@ Sobrescrevemos o método `antesAtualizaObjetoAtual` para que os campos correspon
 	<!-- Demais componentes ocultados para brevidade -->
 ```
 
+## Componente Tabbox
+
+![Tabbox](./imagens/componentes/tabbox.png)
+
+Este componente é um *container* usado para agrupar componentes em abas separadas.  
+Apenas uma aba é exibida por vez e é útil quando uma interface possuí muitos componentes e precisa de organização.
+
+**Exemplo**
+```xml
+<tabbox>
+	<tabs>
+		<tab label="Primeira Aba" />
+		<tab label="Segunda Aba" />
+	</tabs>
+	<tabpanels>
+		<tabpanel>
+			//Conteúdo da primeira aba
+		</tabpanel>
+		<tabpanel>
+			//Conteúdo da segunda aba
+		</tabpanel>
+	</tabpanels>
+</tabbox>
+```
+
 ## Componente InternalWindow
 
 ![Tabbox](./imagens/componentes/internalwindow.png)
@@ -370,6 +372,8 @@ Este componente é um *container* usado para agrupar e exibir componentes em uma
 ```
 
 No exemplo acima, utilizamos a propriedade `onClick` associada com o método do ZK `getNextSibling()` para retornar a `internalwindow` que vem logo após o botão e, em seguida, abrir o modal com o método `doModal()`. 
+
+---
 
 ### Propriedades
 
