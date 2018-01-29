@@ -357,6 +357,9 @@ Este componente é um *container* usado para agrupar e exibir componentes em uma
 **Exemplo** 
 
 ```xml
+<button label="Abrir Modal"
+	onClick="self.getNextSibling().doModal()" />
+
 <internalwindow title="Título do Modal"
 	visible="false" width="30%" height="30%" position="center, center"
 	closable="true" maximizable="true" minimizable="true" >
@@ -365,6 +368,8 @@ Este componente é um *container* usado para agrupar e exibir componentes em uma
 							
 </internalwindow>
 ```
+
+No exemplo acima, utilizamos a propriedade `onClick` associada com o método do ZK `getNextSibling()` para retornar a `internalwindow` que vem logo após o botão e, em seguida, abrir o modal com o método `doModal()`. 
 
 ### Propriedades
 
