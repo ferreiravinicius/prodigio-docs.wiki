@@ -1,7 +1,8 @@
 1. Entrada de Dados
 	- [TextBoxBind](#componente-textboxbind)
 	- [DateBoxBind](#componente-dateboxbind)
-	- [CpfBoxBind](#componente-cpfdateboxbind)
+	- [CpfBoxBind](#componente-cpfboxbind)
+	- [CepBoxBind] (#componente-cepboxbind)
 	- [MoneyBoxBind](#componente-moneyboxbind)
 	- [TelefoneBoxBind](#componente-telefoneboxbind)
 2. Containers
@@ -16,7 +17,7 @@ Por exemplo, um campo para digitar o "nome" em uma entidade "funcionário".
 
 - Vinculando Objetos ao Componente
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
-	- `id` vincula um objeto ao componente especificando o **nome do atributo**.
+	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 ---
 
@@ -49,11 +50,11 @@ ou
 
 ![Dateboxbind](./imagens/componentes/dateboxbind.png)
 
-Este componente é uma **caixa de edição** que armazena uma data. Após clicar no ícone, um calendário irá surgir para uma data ser selecionada pelo usuário.
+Este componente é uma **caixa de edição** que armazena uma data. Após clicar no ícone, um calendário irá surgir para que uma data possa ser selecionada pelo usuário.
 
 - Vinculando Objetos ao Componente
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
-	- `id` vincula um objeto ao componente especificando o **nome do atributo**.
+	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 **Exemplos**
 ```xml
@@ -74,11 +75,11 @@ ou
 
 ![Cpfboxbind](./imagens/componentes/cpfboxbind.png)
 
-Este componente é uma **caixa de texto** com máscara de CPF, recebendo valores do tipo **String**.
+Este componente é uma **caixa de texto** com máscara de CPF. Recebe valor do tipo `String`.
 
 - Vinculando Objetos ao Componente
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
-	- `id` vincula um objeto ao componente especificando o **nome do atributo** especificado na classe domínio.
+	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 **Exemplos**
 ```xml
@@ -95,15 +96,26 @@ ou
 </dateboxbind>
 ```
 
+## Componente CepBoxBind
+
+![Cepboxbind](./imagens/componentes/cepboxbind.png)
+
+Este componente é uma **caixa de texto** com máscara de CEP. Recebe valor do tipo `String`.
+
+- Vinculando Objetos ao Componente
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
+
+
 ## Componente MoneyBoxBind
 
 ![MoneyBoxBind](./imagens/componentes/moneyboxbind.png)
 
-Este componente é uma **caixa de texto** com máscara de moeda, recebe valores do tipo **BigDecimal**.
+Este componente é uma **caixa de texto** com máscara de moeda. Recebe valor do tipo `BigDecimal`.
 
 - Vinculando Objetos ao Componente
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
-	- `id` vincula um objeto ao componente especificando o **nome do atributo** especificado na classe domínio.
+	- `id` forma abreviada de vincular um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 **Exemplos**
 ```xml
@@ -123,11 +135,11 @@ ou
 ## Componente TelefoneBoxBind
 
 **Importante**
-> Componente em fase de desenvolvilmento, o bind deve ser feito através do *nomeDoObjeto*.
+> Componente em fase de desenvolvilmento, o bind deve ser feito através da propriedade `nomeDoObjeto`.
 
 ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png)
 
-Este componente é uma **caixa de texto** com máscara de telefone, recebe valores do tipo **String**.
+Este componente é uma **caixa de texto** com máscara de telefone. Recebe valor do tipo `String`.
 
 - Vinculando Objetos ao Componente
 	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
@@ -335,3 +347,36 @@ Sobrescrevemos o método `antesAtualizaObjetoAtual` para que os campos correspon
 	
 	<!-- Demais componentes ocultados para brevidade -->
 ```
+
+## Componente InternalWindow
+
+![Tabbox](./imagens/componentes/internalwindow.png)
+
+Este componente é um *container* usado para agrupar e exibir componentes em uma janela interna (modal).  
+
+**Exemplo** 
+
+```xml
+<internalwindow title="Título do Modal"
+	visible="false" width="30%" height="30%" position="center, center"
+	closable="true" maximizable="true" minimizable="true" >
+
+		<!-- Seus componentes/conteúdos -->
+							
+</internalwindow>
+```
+
+### Propriedades
+
+Detalhamento das propriedades que podem ser utilizadas em um componente do tipo `internalwindow`.
+
+| Nome    | Descrição | Valores |
+| ------- | --------- | ------- |
+| visible | Define se o modal deve ser visivel ou não ao carregar a página. Importante para o funcionamento correto do compontente. | `Boolean` deve ser setado como `false`. |
+| closable | Define se o modal pode ser fechado pelo usuário. | `Boolean`. Padrão `false`. |
+| minimizable | Define se o modal pode ser minimizado pelo usuário. | `Boolean`. Padrão `false`. |
+| maximizable | Define se o modal pode ser maximizado pelo usuário (tela cheia). | `Boolean`. Padrão `false`. |
+| title | Define a String de título da janela na barra superior. | `String` |
+| position | Define o posicionamento inicial do modal. O posicionamento pode ser `center`, `top`, `left`, `right` e `bottom`. | `String` no modelo `posx, posy`. |
+| width | Define a largura inicial do modal. | `String` com a medida, ex `30%` ou `600px`.  |
+| height | Define a altura inicial do modal. | `String` com a medida, ex `30%` ou `600px`.  |
