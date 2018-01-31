@@ -13,8 +13,6 @@ Criando os atributos nas entidades envolvidas.
 @Entity
 public class FuncionarioEnderecoVO extends TutorialBaseVO {
 	
-	private static final long serialVersionUID = 1364403853073011998L;
-	
 	private String rua;
 	private String numero;
 	private String bairro;
@@ -180,11 +178,11 @@ public List<CidadeVO> filtrarCidade(Bandboxbind box) {
 //Demais métodos omitidos para brevidade
 ```
 
-Sobrescrevemos o método `antesAtualizaObjetoAtual` para que, quando selecinarmos algum objeto já persistido para visualização,  os campos auxiliares correspondentes ao **país** e **estado** sejam preenchidos com os dados existentes.  
+Em seguida, sobrescrevemos o método `antesAtualizaObjetoAtual` para que, quando selecinarmos algum objeto já persistido para visualização,  os campos auxiliares correspondentes ao **país** e **estado** sejam preenchidos com os dados existentes.  
 
 *Importante!*
 > Este passo é necessário uma vez que `PaisVO` e `EstadoVO` são entidades relacionadas à `CidadeVO`, ou seja, elas não são persistidas diretamente na entidade `FuncionarioEnderecoVO` e, sendo assim, não podem ser acessadas da mesma forma que acessamos `CidadeVO`.  
-> Como utilizamos um objeto auxiliar do tipo `EstadoVO`, criado no *Controller* para a exibição dos dados, devemos preencher ele com o dado retornado do banco que esta relacionado à `CidadeVO` já persistido. 
+> Como utilizamos um objeto auxiliar do tipo `EstadoVO`, criado no **controller** para a exibição dos dados, devemos preencher ele com o dado retornado do banco que esta relacionado à `CidadeVO` já persistido. 
 
 
 <sup>**FuncionarioCtr.class**</sup>
