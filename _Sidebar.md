@@ -8,7 +8,7 @@
 ## Tutoriais
 
 - [[Primeira Aplicação com Prodígio]]
-- [[Aplicação Completa com Prodígio]]
+- [[Aplicação Completa com Prodigio]]
 
 ## Snippets
 
