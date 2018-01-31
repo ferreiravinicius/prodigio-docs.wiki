@@ -28,13 +28,13 @@ Nesta etapa iremos criar uma Entidade para "Tarefas".
 > As entidades devem ser **obrigatoriamente** criadas no domínio da aplicação, sendo assim, no diretório `tutorial-domain`.
 
 Para criar uma entidade, clique com o botão direito sobre o diretório `tutorial-domain`, selecione `New > Class` e pressione `Finish`.  
-Certifique-se de que os campos estão preenchidos conforme ilustrado abaixo.
+Certifique-se de que os campos estão preenchidos conforme ilustrado abaixo. Vale lembrar que a classe esta sendo criada dentro de um pacote que estamos nomeando como `tarefa`. Este pacote é um **módulo** do nosso projeto, o qual representa um subgrupo do modelo de domínio.
 
 **Entidade Tarefa**
 
 ![Nova Classe Entidade](./imagens/tutorial-rapido/5-nova-entidade.png)  
 
-<sup><sup>PS</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
+<sup><sup>NOTA</sup> O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.entidades.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
 
 Uma vez com a classe gerada, herde de `ProVO` e crie os atributos conforme o código abaixo.
 
@@ -96,7 +96,7 @@ public class TarefaVO extends ProVO {
 ```
 
 Ceritifique-se de que as classes estão sendo apropriadamente especificadas no arquivo de [configuração do Hibernate](configurando-ambiente-de-desenvolvimento#configurando-o-arquivo-de-persistencia) para que o mesmo faça o mapeamento das entidades no banco de dados.  
-Para isso, pressione `Ctrl + Shift + R`, abra o arquivo `persistence.xml` e adicione as entidades.
+Para isso, pressione `Ctrl + Shift + R`, abra o arquivo `persistence.xml` e adicione entradas para a entidade `TarefaVO`, conforme o código abaixo.
 
 ```xml
 ...
@@ -107,9 +107,10 @@ Para isso, pressione `Ctrl + Shift + R`, abra o arquivo `persistence.xml` e adic
 	<!--ENTIDADES PRODIGIO-->
 	<class>br.gov.prodemge.prodigio.tutorial.entidades.tarefa.TarefaVO</class>
 	
-	<!-- Demais tags ocultadas para brevidade -->
+	<!-- Demais tags ocultadas para brevidade do exemplo -->
 ...
 ```
+---
 
 ### Criando o Controller
 
@@ -117,18 +118,18 @@ Um Controller é uma classe de controle do padrão MVC relativo a um processo el
 Tem a função de atualizar a interface gráfica e lidar com dados dos modelos. 
 
 **Regras de Nomenclatura**  
-> Os *Controllers* devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
+> Os *controllers* devem iniciar com **letra maiúscula** e ter o sufixo **Ctr**. 
 
 **Importante**
-> Os *controllers* devem ser **obrigatoriamente** criados no **frontend** da aplicação, sendo assim, no diretório `nomeaplicacao-frontend`.
+> Os *controllers* devem ser **obrigatoriamente** criados no **frontend** da aplicação, sendo assim, no diretório `tutorial-frontend`.
 
 Para criar um *controller*, clique com o botão direito sobre o diretório `tutorial-frontend` e pressione `New > Class`.  
 Em seguida preencha os campos conforme imagem abaixo.
 
 ![Novo Controller](./imagens/tutorial-rapido/6-novo-controller.png)
-<sup><sup>PS</sup>O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
+<sup><sup>NOTA</sup> O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
 
-Uma vez com a classe gerada, herde de `ProCtr<TarefaVO>` e sobescreva o método `doAfterCompose()` conforme o código abaixo. 
+Uma vez com a classe gerada, herde de `ProCtr<TarefaVO>` e sobrescreva o método `doAfterCompose()` conforme o código abaixo. 
 
 ```java
 package br.gov.prodemge.prodigio.tutorial.controle.tarefa;
@@ -149,7 +150,9 @@ public class TarefaCtr extends ProCtr<TarefaVO> {
 }
 ```
 
-<sup><sup>PS</sup>O método sobrescrito `doAfterCompose()` é invocado após renderizar os componentes na página.</sup>
+<sup><sup>NOTA</sup> O método sobrescrito `doAfterCompose()` é invocado após renderizar os componentes na página.</sup>
+
+---
 
 ### Criando a Zul
 
