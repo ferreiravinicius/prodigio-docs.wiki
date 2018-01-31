@@ -1,6 +1,7 @@
 ## Documentação
 
 [[Componentes]]
+[[Configurando Ambiente de Desenvolvimento]]
 
 ## Tutoriais
 
@@ -8,4 +9,4 @@
 
 ## Snippets
 
-[[Snippets#bandboxbind-aninhado-com-dependencia]]
+[Bandboxbind Aninhado](Snippets#bandboxbind-aninhado-com-dependencia)
