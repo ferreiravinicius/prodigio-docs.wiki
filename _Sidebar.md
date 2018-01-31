@@ -8,5 +8,4 @@
 
 ## Snippets
 
-Todo: agrupar snippers e linkar pelo #
-[[Bandbox Aninhado]]
+[[Snippets#bandboxbind-aninhado-com-dependencia]]
