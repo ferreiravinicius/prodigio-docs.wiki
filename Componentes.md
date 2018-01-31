@@ -159,7 +159,7 @@ Este componente é uma **caixa de texto** com máscara de telefone. Recebe valor
 
 ### Listando Valores de um Enum
 
-Para listar os valores de uma enumeração num Bandbox basta vincular o atributo do tipo `Enum`, na classe entidade, a propriedade `nomeDoObjeto` do componente. 
+Para listar os valores de uma enumeração num Bandbox basta vincular o atributo do tipo `Enum` à propriedade `nomeDoObjeto` do componente. 
 
 ```xml
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEnum"></bandboxbind>
@@ -174,6 +174,25 @@ Para listar os registros de uma entidade num Bandbox basta vincular um objeto da
 ```xml
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.atributoEntidade"></bandboxbind>
 ```
+
+---
+
+### Vinculando Compontentes com Dependência
+
+Nos casos em que a listagem do `bandboxbind` depende do que foi selecionado em algum outro componente, é possível aninha-los e vincular a eles uma relação de dependência.  
+Para que o vinculo seja estabelecido utilizamos a propriedade `dependeDoComponente` para setar o `identificador` do componente o qual existe a dependência e a propriedade `metodoFiltro` para identificar o método no *controller* responsável por filtrar a listagem baseada no componente dependido.
+
+```xml
+<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.**objetoPai**"
+	identificador="**componentePai**">
+</bandboxbind>
+					
+<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.**objetoComDependencia**"
+	dependeDoComponente="**componentePai**" metodoFiltro="**meuMetodoFiltro**">
+</bandboxbind>
+```
+
+Para melhor ilustação, veja o [exemplo com aninhamento de países, estados e cidades](#bandboxbind-aninhado-com-dependencia).
 
 ---
 
