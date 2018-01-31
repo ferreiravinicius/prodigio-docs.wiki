@@ -4,6 +4,8 @@ No exemplo a seguir criaremos três `bandboxbind` aninhados com dependência.
 Num caso de uso de cadastro de endereço para funcionários, teremos uma *entidade* nomeada `FuncionarioEnderecoVO` que irá servir de envolcro para os dados relacionados ao logradouro da pessoa.  
 A listagem de cidades vai depender do estado selecionado e, que consequentemente, depende do país selecionado.
 
+### Entidades
+
 Criando os atributos nas entidades envolvidas.
 
 <sup>**FuncionarioEnderecoVO.class**</sup>
@@ -135,46 +137,47 @@ public class CidadeVO extends TutorialBaseVO {
 	//Demais atributos, getters e setters omitidos para brevidade do exemplo
 }
 ```
-
 --- 
+
+### Controller
 
 No *Controller* iremos criar os objetos e métodos que nos auxiliarão no preenchimento dos componentes.  
 Criando os métodos responsáveis por filtrar os resultados no nosso `banboxbind` na classe *controller*.
 
 <sup>**FuncionarioCtr.class**</sup>
 ```java
-	public List<EstadoVO> filtrarEstado(Bandboxbind box) {
+public List<EstadoVO> filtrarEstado(Bandboxbind box) {
 
-		List<EstadoVO> retorno = new ArrayList<EstadoVO>();
+	List<EstadoVO> retorno = new ArrayList<EstadoVO>();
 
-		Bandboxbind componenteDependido = (Bandboxbind) ProHelperView
-				.recuperaBandboxParaAninhar(getWindowAtual(),
-						box.getDependeDoComponente());
-		PaisVO pais = (PaisVO) componenteDependido.getObject();
+	Bandboxbind componenteDependido = (Bandboxbind) ProHelperView
+			.recuperaBandboxParaAninhar(getWindowAtual(),
+					box.getDependeDoComponente());
+	PaisVO pais = (PaisVO) componenteDependido.getObject();
 
-		if (pais != null)
-			retorno.addAll(pais.getEstados());
+	if (pais != null)
+		retorno.addAll(pais.getEstados());
 
-		return retorno;
-	}
+	return retorno;
+}
 
 
-	public List<CidadeVO> filtrarCidade(Bandboxbind box) {
+public List<CidadeVO> filtrarCidade(Bandboxbind box) {
 
-		List<CidadeVO> retorno = new ArrayList<CidadeVO>();
+	List<CidadeVO> retorno = new ArrayList<CidadeVO>();
 
-		Bandboxbind componenteDependido = (Bandboxbind) ProHelperView
-				.recuperaBandboxParaAninhar(getWindowAtual(),
-						box.getDependeDoComponente());
-		EstadoVO estado = (EstadoVO) componenteDependido.getObject();
+	Bandboxbind componenteDependido = (Bandboxbind) ProHelperView
+			.recuperaBandboxParaAninhar(getWindowAtual(),
+					box.getDependeDoComponente());
+	EstadoVO estado = (EstadoVO) componenteDependido.getObject();
 
-		if (estado != null)
-			retorno.addAll(estado.getCidades());
+	if (estado != null)
+		retorno.addAll(estado.getCidades());
 
-		return retorno;
-	}
+	return retorno;
+}
 	
-	//Demais métodos omitidos para brevidade
+//Demais métodos omitidos para brevidade
 ```
 
 Sobrescrevemos o método `antesAtualizaObjetoAtual` para que, quando selecinarmos algum objeto já persistido para visualização,  os campos auxiliares correspondentes ao **país** e **estado** sejam preenchidos com os dados existentes.  
@@ -186,13 +189,13 @@ Sobrescrevemos o método `antesAtualizaObjetoAtual` para que, quando selecinarmo
 
 <sup>**FuncionarioCtr.class**</sup>
 ```java
-	@Override
-	protected void antesAtualizaObjetoAtual(Object objetoAtual) {
-		super.antesAtualizaObjetoAtual(objetoAtual);
-		
-		EstadoVO estado = getObjetoAtual().getEndereco().getCidade().getEstado();
-		setEstado(estado);
-	}
+@Override
+protected void antesAtualizaObjetoAtual(Object objetoAtual) {
+	super.antesAtualizaObjetoAtual(objetoAtual);
+	
+	EstadoVO estado = getObjetoAtual().getEndereco().getCidade().getEstado();
+	setEstado(estado);
+}
 ```
 
 Sobrescrevemos o método `configuraValoresPadroesParaObjeto` com a finalidade de...
@@ -214,29 +217,36 @@ protected void configuraValoresPadroesParaObjeto() {
 } 
 ```
 
+---
+
+### View 
+
+Criamos os componentes com seus respectivos `identificadores`, setamos as dependências necessárias com o `dependeDoComponente` e no `metodoFiltro` definimos os métodos do *controller* que irão filtrar a listagem de resultados no respectivo componente.
+
+
 <sup>**Funcionario.zul**</sup>
 ```xml
-	<label value="Pais" />
-	<bandboxbind
-		nomeDoObjeto="classecontrole.estado.pais"
-		labelValorList="Nome:nome; UF:abreviacao"
-		atributoQueSeraVisualizado="nome" identificador="pais">
-	</bandboxbind>
+<label value="Pais" />
+<bandboxbind
+	nomeDoObjeto="classecontrole.estado.pais"
+	labelValorList="Nome:nome; UF:abreviacao"
+	atributoQueSeraVisualizado="nome" identificador="pais">
+</bandboxbind>
 
-	<label value="Estado" />
-	<bandboxbind
-		nomeDoObjeto="classecontrole.estado"
-		labelValorList="Nome:nome; UF:abreviacao"
-		atributoQueSeraVisualizado="nome" identificador="estado"
-		dependeDoComponente="pais" metodoFiltro="filtrarEstado">
-	</bandboxbind>
+<label value="Estado" />
+<bandboxbind
+	nomeDoObjeto="classecontrole.estado"
+	labelValorList="Nome:nome; UF:abreviacao"
+	atributoQueSeraVisualizado="nome" identificador="estado"
+	dependeDoComponente="pais" metodoFiltro="filtrarEstado">
+</bandboxbind>
 
-	<label value="Cidade" />
-	<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.endereco.cidade"
-		labelValorList="Nome:nome; UF:abreviacao"
-		atributoQueSeraVisualizado="nome" dependeDoComponente="estado"
-		metodoFiltro="filtrarCidade">
-	</bandboxbind>
+<label value="Cidade" />
+<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.endereco.cidade"
+	labelValorList="Nome:nome; UF:abreviacao"
+	atributoQueSeraVisualizado="nome" dependeDoComponente="estado"
+	metodoFiltro="filtrarCidade">
+</bandboxbind>
 	
-	<!-- Demais componentes ocultados para brevidade -->
+<!-- Demais componentes ocultados para brevidade -->
 ```
