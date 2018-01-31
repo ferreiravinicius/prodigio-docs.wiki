@@ -1,5 +1,1 @@
-Prodígio Docs
-
- 
-
-[getNextSibling()](https://www.zkoss.org/javadoc/7.0.2/zk/org/zkoss/zk/ui/Component.html#getNextSibling())
+O Prodígio é um Metaframework em Java desenvolvido e mantido pela Companhia de Tecnologia da Informação do Estado de Minas Gerais.
