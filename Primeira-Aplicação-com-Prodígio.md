@@ -126,7 +126,8 @@ Tem a função de atualizar a interface gráfica e lidar com dados dos modelos.
 Para criar um *controller*, clique com o botão direito sobre o diretório `tutorial-frontend` e pressione `New > Class`.  
 Em seguida preencha os campos conforme imagem abaixo.
 
-![Novo Controller](./imagens/tutorial-rapido/6-novo-controller.png)
+![Novo Controller](./imagens/tutorial-rapido/6-novo-controller.png)  
+
 <sup><sup>NOTA</sup> O campo package deve ser preenchido como `br.gov.prodemge.prodigio.tutorial.controle.tarefa` onde o próprio Eclipse irá criar um package com o sufixo `tarefa`, caso não exista.</sup>
 
 Uma vez com a classe gerada, herde de `ProCtr<TarefaVO>` e sobrescreva o método `doAfterCompose()` conforme o código abaixo. 
