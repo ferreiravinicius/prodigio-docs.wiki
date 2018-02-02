@@ -141,7 +141,7 @@ public class CidadeVO extends TutorialBaseVO {
 
 No **controller** iremos criar os objetos e métodos que nos auxiliarão na utilização dos componentes.  
 
-**Importante!**
+*Importante!*
 > No nosso modelo só conseguimos acessar o **estado** e **país** através da **cidade** que é persistida na nossa entidade de **endereço**, ou seja, em `FuncionarioEnderecoVO`, quando precisamos ter acesso aos dados do endereço, temos que seguir a seguinte hierarquia `CidadeVO > EstadoVO > PaisVO`.  
 > Isso vira um problema na hora de aninhar os componentes uma vez que queremos percorrer o caminho inverso, ou seja, primeiro queremos selecionar o **país**, que então irá filtrar os **estados** e que, consequentemente, irá filtrar as **cidades** cadastradas. Numa situação em que estamos cadastrando um novo registro, por exemplo, não conseguiríamos utilizar o objeto respectivo a `CidadeVO` da entidade já que ele seria nulo.   
 > Para contornar esta situação iremos criar no **controller** um objeto do tipo `EstadoVO`, que irá nos auxiliar a preencher os componentes respectivos aos **países** e **estados**.  
