@@ -20,7 +20,7 @@ Este componente é uma **caixa de texto** pode ser utilizado quando é necessár
 Por exemplo, um campo para digitar o "nome" em uma entidade "funcionário".
 
 - Vinculando Objetos ao Componente
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando `_classecontrole.objetoAtual.**nomeDoAtributo**_`.
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando `classecontrole.objetoAtual.nomeDoObjeto`.
 	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 ---
@@ -82,7 +82,7 @@ ou
 Este componente é uma **caixa de texto** com máscara de CPF. Recebe valor do tipo `String`.
 
 - Vinculando Objetos ao Componente
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando `classecontrole.objetoAtual.nomeDoAtributo`.
 	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 **Exemplos**
@@ -107,7 +107,7 @@ ou
 Este componente é uma **caixa de texto** com máscara de CEP. Recebe valor do tipo `String`.
 
 - Vinculando Objetos ao Componente
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando `classecontrole.objetoAtual.nomeDoObjeto`.
 	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 
@@ -118,7 +118,7 @@ Este componente é uma **caixa de texto** com máscara de CEP. Recebe valor do t
 Este componente é uma **caixa de texto** com máscara de moeda. Recebe valor do tipo `BigDecimal`.
 
 - Vinculando Objetos ao Componente
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `nomeDoObjeto` vincula um objeto ao componente especificando `classecontrole.objetoAtual.nomeDoAtributo`.
 	- `id` forma abreviada de vincular um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 **Exemplos**
@@ -146,7 +146,7 @@ ou
 Este componente é uma **caixa de texto** com máscara de telefone. Recebe valor do tipo `String`.
 
 - Vinculando Objetos ao Componente
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando `classecontrole.objetoAtual.nomeDoObjeto`.
 
 **Exemplos**
 ```xml
