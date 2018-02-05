@@ -423,7 +423,27 @@ Este componente é utilizado para exibir uma imagem no browser.
 
 **Exemplo**
 
+<sup>**Entidade**</sup>
+```java
+private byte[] foto;
+
+@Override
+@Lob
+public byte[] getImagem() {
+	return super.getImagem();
+}
+
+public void setImagem(byte[] foto) {
+	this.foto = foto;
+}
+
+//Demais atributos e métodos ocultados para brevidade do exemplo
+```
+
+<sup>**Interface.zul**</sup>
 ```xml
 <button label="Carregar Imagem" id="carregar" onClick='classecontrole.anexar("imagem")' />
 <imagebind id="imagem" width="200px" content="@{classecontrole.objetoAtual.foto}" />
 ```
+
+No exemplo acima, na propriedade `onClick` do botão foi invocado o método `anexar` da classe controle. Este método recebe como parâmetro o `id` do componente `imagebind` que ira exibir a imagem.
