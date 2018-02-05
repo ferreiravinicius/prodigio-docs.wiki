@@ -9,6 +9,8 @@
 2. Containers
 	- [Tabbox](#componente-tabbox)
 	- [InternalWindow](#componente-internalWindow)
+3. Visualização de Dados
+	- [ImageBind](#componente-imagebind)
 
 ## Componente TextBoxBind
 
@@ -408,3 +410,20 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 | position | Define o posicionamento inicial do modal. O posicionamento pode ser `center`, `top`, `left`, `right` e `bottom`. | `String` no modelo `posx, posy`. |
 | width | Define a largura inicial do modal. | `String` com a medida, ex `30%` ou `600px`.  |
 | height | Define a altura inicial do modal. | `String` com a medida, ex `30%` ou `600px`.  |
+
+## Componente ImageBind
+
+![ImageBind](./imagens/componentes/imagebind.png)
+
+Este componente é utilizado para exibir uma imagem no browser. 
+
+- Vinculando Objetos ao Componente
+	- `content` vincula um objeto ao componente epecificando `@{classecontrole.objetoAtual.nomeDoObjeto`.
+	- `id` vincula um identificador ao `imagebind` e o qual servirá para funcionar juntamente com o botão de upload.
+
+**Exemplo**
+
+```xml
+<button label="Carregar Imagem" id="carregar" onClick='classecontrole.anexar("imagem")' />
+<imagebind id="imagem" width="200px" content="@{classecontrole.objetoAtual.foto}" />
+```
