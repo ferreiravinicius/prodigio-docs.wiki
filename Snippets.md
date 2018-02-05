@@ -139,8 +139,38 @@ public class CidadeVO extends TutorialBaseVO {
 
 ### Controller
 
-No *Controller* iremos criar os objetos e métodos que nos auxiliarão no preenchimento dos componentes.  
-Criando os métodos responsáveis por filtrar os resultados no nosso `banboxbind` na classe *controller*.
+No **controller** iremos criar os objetos e métodos que nos auxiliarão na utilização dos componentes.  
+
+*Importante!*
+> No nosso modelo só conseguimos acessar o **estado** e **país** através da **cidade** que é persistida na nossa entidade de **endereço**, ou seja, em `FuncionarioEnderecoVO`, quando precisamos ter acesso aos dados do endereço, temos que seguir a seguinte hierarquia `CidadeVO > EstadoVO > PaisVO`.  
+> Isso vira um problema na hora de aninhar os componentes uma vez que queremos percorrer o caminho inverso, ou seja, primeiro queremos selecionar o **país**, que então irá filtrar os **estados** e que, consequentemente, irá filtrar as **cidades** cadastradas. Numa situação em que estamos cadastrando um novo registro, por exemplo, não conseguiríamos utilizar o objeto respectivo a `CidadeVO` da entidade já que ele seria nulo.   
+> Para contornar esta situação iremos criar no **controller** um objeto do tipo `EstadoVO`, que irá nos auxiliar a preencher os componentes respectivos aos **países** e **estados**.  
+
+Conforme o código abaixo, crie um objeto do tipo `EstadoVO` no **controller** e seus respectivos *getter* e *setter*.
+
+<sup>**FuncionarioCtr.class**</sup>
+```java
+private EstadoVO estado = new EstadoVO();
+
+//Demais atributos e métodos ocultados para brevidade do exemplo
+
+public EstadoVO getEstado() {
+	if (estado == null)
+		estado = new EstadoVO();
+		
+	if (estado.getPais() == null) {
+		estado.setPais(new PaisVO());
+	}
+	
+	return estado;
+}
+
+public void setEstado(EstadoVO estado) {
+	this.estado = estado;
+}
+```
+
+Em seguida, crie os métodos responsáveis por filtrar os resultados no nosso `banboxbind` na classe *controller*, conforme o código abaixo.
 
 <sup>**FuncionarioCtr.class**</sup>
 ```java
@@ -178,12 +208,10 @@ public List<CidadeVO> filtrarCidade(Bandboxbind box) {
 //Demais métodos omitidos para brevidade
 ```
 
-Em seguida, sobrescrevemos o método `antesAtualizaObjetoAtual` para que, quando selecinarmos algum objeto já persistido para visualização,  os campos auxiliares correspondentes ao **país** e **estado** sejam preenchidos com os dados existentes.  
+Agora sobrescrevemos o método `antesAtualizaObjetoAtual` para que, quando selecionarmos algum objeto já persistido para visualização,  os componentes auxiliares correspondentes ao **país** e **estado** sejam preenchidos com os dados recuperados do banco.  
 
 *Importante!*
-> Este passo é necessário uma vez que `PaisVO` e `EstadoVO` são entidades relacionadas à `CidadeVO`, ou seja, elas não são persistidas diretamente na entidade `FuncionarioEnderecoVO` e, sendo assim, não podem ser acessadas da mesma forma que acessamos `CidadeVO`.  
-> Como utilizamos um objeto auxiliar do tipo `EstadoVO`, criado no **controller** para a exibição dos dados, devemos preencher ele com o dado retornado do banco que esta relacionado à `CidadeVO` já persistido. 
-
+> Este passo é necessário uma vez que os componentes referentes ao `PaisVO` e `EstadoVO` são ligados ao objeto auxiliar criado no **controller** e não ao objeto de `CidadeVO` da nossa entidade, conforme explicado acima. Sendo assim, devemos setar diretamente no objeto auxiliar o **estado** referente ao endereço recuperado do banco.
 
 <sup>**FuncionarioCtr.class**</sup>
 ```java
