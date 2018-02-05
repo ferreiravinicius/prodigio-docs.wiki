@@ -20,7 +20,7 @@ Este componente é uma **caixa de texto** pode ser utilizado quando é necessár
 Por exemplo, um campo para digitar o "nome" em uma entidade "funcionário".
 
 - Vinculando Objetos ao Componente
-	- `nomeDoObjeto` vincula um objeto ao componente epecificando _classecontrole.objetoAtual.**nomeDoAtributo**_.
+	- `nomeDoObjeto` vincula um objeto ao componente epecificando `_classecontrole.objetoAtual.**nomeDoAtributo**_`.
 	- `id` vincula um objeto ao componente. É necessário especificar o **nome do atributo** referente ao objeto na classe domínio.
 
 ---
