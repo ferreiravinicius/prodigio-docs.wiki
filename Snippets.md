@@ -196,7 +196,8 @@ protected void antesAtualizaObjetoAtual(Object objetoAtual) {
 }
 ```
 
-Sobrescrevemos o método `configuraValoresPadroesParaObjeto` com a finalidade de...
+Sobrescrevemos o método `configuraValoresPadroesParaObjeto` para criar a relação entre as entidades `FuncionarioVO` e `FuncionarioEnderecoVO`.
+Como existe a relação bidirecional *um-para-um* 
 
 ```java
 @Override
