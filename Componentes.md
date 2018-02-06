@@ -205,8 +205,8 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 
 | Nome    | Descrição | Valores |
 | ------- | --------- | ------- |
-| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` no modelo `MeuTitulo:nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
-| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento que já estiver selecionado, na caixa de texto. | `String` no modelo `nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
+| labelValorList | Define quais atributos do objeto serão exibidos na listagem quando o componente for expandido. | `String` no modelo `MeuTitulo:nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#exemplo-1-bandboxbind-simples-listando-entidade)</sup> |
+| atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento que já estiver selecionado, na caixa de texto. | `String` no modelo `nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#exemplo-1-bandboxbind-simples-listando-entidade)</sup> |
 | upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true`. |
 | identificador | Define um identificador único ao componente no escopo que ele se encontra. Similar ao `id` porem permite mais de um identificador por escopo. Utilizado quando existe dependência de componentes. | `String` |
 | atribuicaoAutomatica | Seta automaticamente como selecionado o primeiro item da lista que irá preencher o componente quando a mesma for filtrada. | `String`. Padrão `S`.  |
