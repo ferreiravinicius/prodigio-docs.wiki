@@ -220,7 +220,7 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 
 ### Exemplos
 
-###Exemplo 1: Bandboxbind Simples Listando Entidade
+### Exemplo 1: Bandboxbind Simples Listando Entidade
 Listagem de "fabricantes" numa *view* de "veiculos" utilizando bandboxbind. 
 
 **VeiculoVO.class**
@@ -268,7 +268,7 @@ E o resultado após popular os fabricantes nos fornece um resultado como a image
 
 ![BandBoxBind com Objeto](./imagens/componentes/bandboxbind-objeto.png)
 
-###Exemplo 2: Bandboxbind Aninhado com Dependência
+### Exemplo 2: Bandboxbind Aninhado com Dependência
 
 **Importante!**
 > Este exemplo foi desacoplado e é possível encontrá-lo em maiores detalhes [neste link](snippets#bandboxbind-aninhado-com-dependencia).
