@@ -415,11 +415,11 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 
 ![ImageBind](./imagens/componentes/imagebind.png)
 
-Este componente é utilizado para exibir uma imagem no browser. 
+Este componente é utilizado para exibir uma imagem no navegador. 
 
 - Vinculando Objetos ao Componente
 	- `content` vincula um objeto ao componente epecificando `@{classecontrole.objetoAtual.nomeDoObjeto`.
-	- `id` vincula um identificador ao `imagebind` e o qual servirá para funcionar juntamente com o botão de upload.
+	- `id` vincula um identificador ao `imagebind` e o qual servirá para funcionar juntamente com outros componentes.
 
 **Exemplo**
 
