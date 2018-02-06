@@ -211,7 +211,7 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 | identificador | Define um identificador único ao componente no escopo que ele se encontra. Similar ao `id` porem permite mais de um identificador por escopo. Utilizado quando existe dependência de componentes. | `String` |
 | abrirPopUp | Lorem ipsum sit amet | `String` |
 | atribuicaoAutomatica | Lorem ipsum sit amet | `String` |
-| atualizarComponentes | Lorem ipsum sit amet | `Boolean` |
+| atualizarComponentes | Define um ou mais componentes a serem atualizados juntamente com o bandboxbind.  | `String` com os `id's` separados por `,`  |
 | componentDependido | Lorem ipsum sit amet. | `String` com o `identificador` do outro componente. |
 | dependeDoComponente | Seta o identificador de algum outro componente do qual possui relação dependência. | `String` com o `identificador` do outro componente. |
 | metodoFiltro | Define o nome do método a ser chamado no Controller para filtrar a listagem de resultados no componente. | `String` com o nome do método. |
