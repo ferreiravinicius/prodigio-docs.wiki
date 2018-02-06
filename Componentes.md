@@ -185,12 +185,12 @@ Nos casos em que a listagem do `bandboxbind` depende do que foi selecionado em a
 Para que o vinculo seja estabelecido utilizamos a propriedade `dependeDoComponente` para setar o `identificador` do componente o qual existe a dependência e a propriedade `metodoFiltro` para identificar o método no *controller* responsável por filtrar a listagem baseada no componente dependido.
 
 ```xml
-<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.**objetoPai**"
-	identificador="**componentePai**">
+<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.objetoPai"
+	identificador="componentePai">
 </bandboxbind>
 					
-<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.**objetoComDependencia**"
-	dependeDoComponente="**componentePai**" metodoFiltro="**meuMetodoFiltro**">
+<bandboxbind nomeDoObjeto="classecontrole.objetoAtual.objetoFilho"
+	dependeDoComponente="componentePai" metodoFiltro="meuMetodoFiltrarFilhos">
 </bandboxbind>
 ```
 
@@ -221,7 +221,7 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 ### Exemplos
 
 ##### Bandboxbind simples listando entidade
-Listagem de "fabricantes" na interface de "veiculo" utilizando bandboxbind. 
+Listagem de "fabricantes" numa *view* de "veiculos" utilizando bandboxbind. 
 
 **VeiculoVO.class**
 ```java
@@ -235,7 +235,7 @@ public class VeiculoVO extends TutorialBaseVO {
 	public FabricanteVO getFabricante() {
 		return fabricante;
 	}
-	//Ocultando demais atributos, getters e setters para brevidade
+	//Ocultando demais métodos e atributos para brevidade do exemplo
 }
 ```
 <sup><sup>NOTA</sup> Foi criado uma relação de muitos-para-um unidirecional para fins de exemplo.</sup>
@@ -250,7 +250,7 @@ public class FabricanteVO extends TutorialBaseVO {
 	private String nome;
 	private String abreviacao;
 	
-	//Ocultando getters e setters para brevidade
+	//Ocultando demais métodos e atributos para brevidade do exemplo
 }
 ```
 
@@ -264,13 +264,16 @@ public class FabricanteVO extends TutorialBaseVO {
 <!-- Demais componentes ocultados para brevidade -->
 ```
 
-E o resultado após popular os fabricantes nos fornece algo como a imagem abaixo.
+E o resultado após popular os fabricantes nos fornece um resultado como a imagem abaixo.
 
 ![BandBoxBind com Objeto](./imagens/componentes/bandboxbind-objeto.png)
 
 ##### Bandboxbind aninhado com dependência
 
-Criamos os métodos responsáveis por filtrar os resultados no nosso banbox (baseado no selecionado).
+**Importante!**
+> Este exemplo foi desacoplado e é possível encontrá-lo em maiores detalhes [neste link](snippets#bandboxbind-aninhado-com-dependencia).
+
+Criamos os métodos responsáveis por filtrar os resultados no nosso bandbox (baseado no selecionado).
 
 <sup>**FuncionarioCtr.class**</sup>
 ```java
