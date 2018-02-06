@@ -209,12 +209,11 @@ Detalhamento das propriedades que podem ser utilizadas em um componente do tipo 
 | atributoQueSeraVisualizado| Define qual atributo do objeto será exibido pro elemento que já estiver selecionado, na caixa de texto. | `String` no modelo `nomeAtributo`. Se não especificado, o `toString()` do objeto será exibido. <sup>[Exemplo](#bandbox-simples)</sup> |
 | upperCase | Define se os valores serão exibidos em caixa alta.  | `Boolean`.  Por padrão `true`. |
 | identificador | Define um identificador único ao componente no escopo que ele se encontra. Similar ao `id` porem permite mais de um identificador por escopo. Utilizado quando existe dependência de componentes. | `String` |
-| abrirPopUp | Lorem ipsum sit amet | `String` |
-| atribuicaoAutomatica | Lorem ipsum sit amet | `String` |
-| atualizarComponentes | Define um ou mais componentes a serem atualizados juntamente com o bandboxbind.  | `String` com os `id's` separados por `,`  |
+| atribuicaoAutomatica | Seta automaticamente como selecionado o primeiro item da lista que irá preencher o componente quando a mesma for filtrada. | `String`. Padrão `S`.  |
+| atualizarComponentes | Define um ou mais componentes a serem atualizados toda vez que um valor for atribuído ao Bandboxbind.  | `String` com os `id's` separados por `,`  |
 | componentDependido | Lorem ipsum sit amet. | `String` com o `identificador` do outro componente. |
-| dependeDoComponente | Seta o identificador de algum outro componente do qual possui relação dependência. | `String` com o `identificador` do outro componente. |
-| metodoFiltro | Define o nome do método a ser chamado no Controller para filtrar a listagem de resultados no componente. | `String` com o nome do método. |
+| dependeDoComponente | Seta o identificador de algum outro componente do qual possui relação de dependência. | `String` com o `identificador` do outro componente. |
+| metodoFiltro | Define o método a ser chamado para filtrar a listagem de resultados no componente. | `String` com o nome do método. |
 
 ---
 
