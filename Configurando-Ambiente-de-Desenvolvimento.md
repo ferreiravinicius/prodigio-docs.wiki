@@ -162,10 +162,10 @@ Verifique se o projeto está configurado com a versão mais recente do Prodigio,
 
 ```xml
 ...
-<version.prodigio>8.1.001-SNAPSHOT</version.prodigio>
+<version.prodigio>8.1.002</version.prodigio>
 ...
 ```
-<sup><sup>NOTA</sup> Até a publicação deste, a versão mais recente é a 8.1.001-SNAPSHOT.</sup>
+<sup><sup>NOTA</sup> Até a publicação deste, a versão mais recente é a 8.1.002.</sup>
 
 Em seguida, selecione os diretórios do projeto na view `Project Explorer` do Eclipse, clique com o botão direito sobre eles e selecione `Maven > Update Project` (atalho `ALT + F5`). Marque a opção `Force Update of Snapshots/Releases`, selecione todas as pastas do projeto e pressione `OK`.
 
