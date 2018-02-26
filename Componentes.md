@@ -5,7 +5,8 @@
 	- [CepBoxBind](#componente-cepboxbind)
 	- [MoneyBoxBind](#componente-moneyboxbind)
 	- [TelefoneBoxBind](#componente-telefoneboxbind)
-	- [BandBoxBind](#componente-bandboxbind)
+	- [BandboxBind](#componente-bandboxbind)
+	- [ListBoxBind](#componente-listboxbind)
 2. Containers
 	- [Tabbox](#componente-tabbox)
 	- [InternalWindow](#componente-internalWindow)
@@ -449,3 +450,19 @@ public void setImagem(byte[] foto) {
 ```
 
 No exemplo acima, na propriedade `onClick` do botão foi invocado o método `anexar` da classe controle. Este método recebe como parâmetro o `id` do componente `imagebind` que ira exibir a imagem.
+
+## Componente ListboxBind
+
+![ListboxBind](./imagens/componentes/listboxbind.png)
+
+Este componente é utilizado para a listagem e seleção múltipla de objetos.
+
+- Vinculando Objetos ao Componente
+	- `nomeDoObjeto` representa a **coleção** na classe entidade que irá persistir os objetos selecionados no ListboxBind. 
+	- `colecaoModelo` vincula uma **coleção** modelo ao componente que irá listar os possíveis itens que estão já persistidos e que poderão ser selecionados.
+	- `multiplo` define que o ListboxBind irá possuir seleção múltipla. Inferido como `true` caso `colecaoModelo` seja especificado explicitamente.
+
+### Propriedades
+
+| Nome | Descrição | Valores |
+| ---- | --------- | ------- | 
