@@ -70,7 +70,7 @@ Talvez você queira filtrar os itens que irão pertencer o modelo para limitar q
 
 | Nome		| Tipo		| Padrão		| Descrição		|
 | :-------: | :-------: | :------------ | :------------ | 
-| nomeDoObjeto | String | N/A | Especifica a coleção a ser persistida com os itens selecionados. Normalmente uma propriedade da entidade acessado pela `classecontrole.objetoAtual.propriedade`.  |
+| nomeDoObjeto | String | N/A | Especifica o objeto (coleção) que será vinculado ao componente e será persistido com os itens selecionados. Normalmente uma propriedade da entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
 | colecaoModelo | String | N/A | Especifica a coleção que servirá de modelo ao listar todos os objetos que poderão ser selecionados. |
 | multiplo | Boolean | false | Especifica se o componente irá possuir seleção múltipla. |
 
