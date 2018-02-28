@@ -2,7 +2,7 @@
 
 ![ListboxBind](./imagens/componentes/listboxbind.png)
 
-Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação @ManyToMany.
+Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação `@ManyToMany`.
 
 ---
 
