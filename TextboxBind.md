@@ -10,3 +10,13 @@
 ![Textboxbind](./imagens/componentes/textboxbind.png)
 
 Este componente é uma *caixa de texto* utilizada para a manipulação de texto pelo usuário. Possuí *bind* automático com a propriedade da entidade que for setada no atributo `nomeDoObjeto`.
+
+## Sumário 
+
+#### Atributos XML
+
+| Nome	    | Tipo      | Descrição     |
+| :-------: | :-------: | :------------ | 
+| nomeDoObjeto | String | Especifica o objeto (String) que será vinculado ao componente. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
+| id | String  | Especifica o nome |
+| multiplo | Boolean  | Especifica se o componente irá possuir seleção múltipla. Padrão `false`. |
