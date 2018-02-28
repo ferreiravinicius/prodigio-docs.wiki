@@ -4,7 +4,7 @@
 
 Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html "javax.persistence.ManyToMany").
 
----
+## Utilização
 
 O código a seguir exemplifica o uso típico do componente, em XML na página ZUL:
 
