@@ -6,7 +6,7 @@ Componente utilizado para listagem e seleção múltipla de uma coleção de obj
 
 ## Utilização
 
-O código a seguir exemplifica o uso típico do componente, em XML na página ZUL:
+O código a seguir exemplifica o uso típico do componente. Em XML na página ZUL:
 
 ```xml
 <listboxbind
