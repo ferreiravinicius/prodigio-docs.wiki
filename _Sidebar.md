@@ -1,11 +1,11 @@
 ## Documentação
 
-###### COMPONENTES
+###### Componentes
 + [[ListboxBind]]  
     + [[Componentes]]
 + [[Componentes]]
 
-###### GUIA
+###### Guias
 + [[Configurando Ambiente de Desenvolvimento]]  
 + [[Controllers]]  
 + [[Regras de Negócio]]  
