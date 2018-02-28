@@ -16,7 +16,7 @@ O código a seguir exemplifica o uso típico do componente, em XML na página ZU
 	label="Título Cabeçalho" />
 ```
 
-Na classe entidade temos uma propriedade coleção que representa os dados persistidos indicado pelo propriedade `nomeDoObjeto` da tag do componente:
+Na classe entidade temos uma coleção que representa os dados persistidos e que foi setado no atributo `nomeDoObjeto` do XML:
 
 ```java
 public class MinhaEntidadeVO extends TutorialBaseVO {
@@ -39,7 +39,7 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 }
 ```
 
-Na classe controle respectiva à entidade disponibilizamos uma lista modelo contendo os itens que poderão ser selecionados:
+Na classe controle respectiva à entidade fornecemos uma lista modelo contendo todos os itens que poderão ser selecionados:
 
 ```java
 public class FuncionarioCtr extends TutorialBaseCtr<FuncionarioVO> {
@@ -61,6 +61,8 @@ public class FuncionarioCtr extends TutorialBaseCtr<FuncionarioVO> {
 	//Demais propriedades ocultadas para brevidade do exemplo
 }	
 ```
+
+Talvez você queira filtrar os itens que irão pertencer o modelo para limitar quais objetos podem ser selecionados pelo usuário.
 
 ## Sumário
 
