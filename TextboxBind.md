@@ -16,7 +16,7 @@ Este componente é uma *caixa de texto* utilizada para a manipulação de texto 
 #### Atributos XML
 
 | Nome	    | Tipo      | Descrição     |
-| :-------: | :-------: | :------------ | 
+| :-------  | :-------: | :------------ | 
 | nomeDoObjeto | String | Especifica o objeto ([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html "java.lang.String")) que será vinculado ao componente. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
 | id | String  | Especifica o nome |
 | multiplo | Boolean  | Especifica se o componente irá possuir seleção múltipla. Padrão `false`. |
