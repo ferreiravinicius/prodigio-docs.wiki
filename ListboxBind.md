@@ -63,7 +63,7 @@ Talvez você queira filtrar os itens que irão pertencer o modelo para limitar q
 
 | Nome	    | Tipo      | Descrição     |
 | :-------: | :-------: | :------------ | 
-| nomeDoObjeto | String | Especifica o objeto (Collection) que será vinculado ao componente e será persistido com os itens selecionados. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
+| nomeDoObjeto | String | Especifica o objeto ([Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html "java.util.Collection")) que será vinculado ao componente e será persistido com os itens selecionados. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
 | colecaoModelo | String | Especifica a coleção que servirá de modelo ao listar todos os objetos que poderão ser selecionados. |
 | multiplo | Boolean | Especifica se o componente irá possuir seleção múltipla. Padrão `false`. |
 
