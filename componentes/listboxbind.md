@@ -42,7 +42,7 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 Na classe controle respectiva à entidade fornecemos uma lista modelo contendo todos os itens que poderão ser selecionados:
 
 ```java
-public class FuncionarioCtr extends TutorialBaseCtr<FuncionarioVO> {
+public class MinhaEntidadeCtr extends TutorialBaseCtr<MinhaEntidadeVO> {
 
 	...
 	
