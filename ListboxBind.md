@@ -1,8 +1,8 @@
-##### public class ListboxBind <br> extends org.zkoss.zul.Listbox implements org.zkoss.zk.ui.ext.AfterCompose
+###### public class ListboxBind <br> extends org.zkoss.zul.Listbox implements org.zkoss.zk.ui.ext.AfterCompose
 
 ![ListboxBind](./imagens/componentes/listboxbind.png "Componente ListboxBind")
 
-Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação `@ManyToMany`.
+Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html).
 
 ---
 
@@ -66,12 +66,12 @@ Talvez você queira filtrar os itens que irão pertencer o modelo para limitar q
 
 ## Sumário
 
-### Atributos XML
+#### Atributos XML
 
 | Nome		| Tipo		| Padrão		| Descrição		|
 | :-------: | :-------: | :------------ | :------------ | 
 | nomeDoObjeto | String | N/A | Especifica a coleção a ser persistida com os itens selecionados. Normalmente uma propriedade da entidade acessado pela `classecontrole.objetoAtual.propriedade`.  |
 | colecaoModelo | String | N/A | Especifica a coleção que servirá de modelo ao listar todos os objetos que poderão ser selecionados. |
-| múltiplo | Boolean | false | Especifica se o componente irá possuir seleção múltipla. |
+|úmultiplo | Boolean | false | Especifica se o componente irá possuir seleção múltipla. |
 
 
