@@ -16,12 +16,11 @@ O código a seguir exemplifica o uso típico do componente. Em XML na página ZU
 	label="Título Cabeçalho" />
 ```
 
-Na classe entidade temos uma coleção que representa os dados persistidos e que foi setado no atributo `nomeDoObjeto` do XML:
+Na classe entidade temos uma coleção que representa os dados persistidos e que foi setado no atributo xml `nomeDoObjeto` do componente:
 
 ```java
 public class MinhaEntidadeVO extends TutorialBaseVO {
 	...
-	
 	private Set<OutraEntidadeVO> colecaoPersistida = new LinkedHashSet<OutraEntidadeVO>();
 	
 	@ManyToMany(fetch = FetchType.EAGER)
@@ -32,20 +31,16 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 	public void setColecaoPersistida(Set<OutraEntidadeVO> colecaoPersistida) {
 		this.colecaoPersistida = colecaoPersistida;
 	}
-	
 	...
-	
 	//Demais propriedades ocultadas para brevidade do exemplo
 }
 ```
 
-Na classe controle respectiva à entidade fornecemos uma lista modelo contendo todos os itens que poderão ser selecionados:
+Na classe controle respectiva à entidade fornecemos uma lista modelo contendo todos os itens que poderão ser selecionados pelo usuário:
 
 ```java
 public class MinhaEntidadeCtr extends TutorialBaseCtr<MinhaEntidadeVO> {
-
 	...
-	
 	public Set<OutraEntidadeVO> getColecaoModelo() {
 		try {
 			return repositorio().listar(new OutraEntidadeVO());
@@ -55,9 +50,7 @@ public class MinhaEntidadeCtr extends TutorialBaseCtr<MinhaEntidadeVO> {
 		
 		return null;
 	}
-	
 	...
-	
 	//Demais propriedades ocultadas para brevidade do exemplo
 }	
 ```
