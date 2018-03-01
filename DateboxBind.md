@@ -1,7 +1,7 @@
 1. [DateboxBind](#componente-dateboxBind)
     + [Utilização](#utilização)
 3. [Sumário](#sumário)
-    + [Atributos Essenciais](#atributos-essenciais)
+    + [Atributos Principais](#atributos-principais)
 
 ## Componente DateboxBind
 
@@ -39,7 +39,7 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 
 ## Sumário
 
-#### Atributos Essenciais
+#### Atributos Principais
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
