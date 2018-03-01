@@ -1,9 +1,8 @@
 ## Documentação
 
 ###### Componentes
-+ [[ListboxBind]]  
-    + [[Componentes]]
-+ [[Componentes]]
++ [TextboxBind e Máscaras](TextboxBind)  
++ [[ListboxBind]]
 
 ###### Guias
 + [[Configurando Ambiente de Desenvolvimento]]  
