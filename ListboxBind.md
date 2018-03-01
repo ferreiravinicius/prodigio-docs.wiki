@@ -5,8 +5,6 @@
 
 ## Componente Listboxbind
 
-###### public class ListboxBind <br> extends org.zkoss.zul.Listbox implements org.zkoss.zk.ui.ext.AfterCompose
-
 ![ListboxBind](./imagens/componentes/listboxbind.png "Componente ListboxBind")
 
 Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html "javax.persistence.ManyToMany").
