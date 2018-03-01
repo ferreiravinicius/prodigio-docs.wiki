@@ -47,7 +47,6 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 	public void setMinhaPropriedade(String minhaPropriedade) {
 		this.minhaPropriedade= minhaPropriedade;
 	}
-
 	...
 	//Demais propriedades ocultadas para brevidade do exemplo
 }
