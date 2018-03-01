@@ -55,7 +55,7 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 
 ## Componentes Estendidos com Máscara
 
-Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam as funcionalidades e funcionamento do `TextboxBind`.
+Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam o funcionamento do `TextboxBind`.
 
 | Tag | Máscara | Tipo do Objeto | Imagem |
 | :--- | :--------- | :------: | :------ |
