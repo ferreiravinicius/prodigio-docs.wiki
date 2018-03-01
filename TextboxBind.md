@@ -53,6 +53,8 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 }
 ```
 
+---
+
 ## Componentes Estendidos com Máscara
 
 Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam as funcionalidades e funcionamento do `TextboxBind`.
@@ -63,6 +65,8 @@ Existem diversos componentes previamente configurados com máscaras de entrada e
 | `<cepboxbind />` | CEP | `String` | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
 | `<moneyboxbind />` | Moeda | **`BigDecimal`** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
 | `<telefoneboxbind />` | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
+
+---
 
 ## Sumário 
 
