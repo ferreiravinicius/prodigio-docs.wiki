@@ -13,7 +13,7 @@
 
 ![Textboxbind](./imagens/componentes/textboxbind.png)
 
-Este componente é uma *caixa de texto* utilizada para a manipulação de texto pelo usuário. Possuí *bind* com a propriedade da classe entidade que for setada no atributo `nomeDoObjeto`.
+Este componente é uma *caixa de edição* utilizada para a manipulação de texto pelo usuário. Possuí *bind* com a propriedade da classe entidade que for setada no atributo `nomeDoObjeto`.
 
 ## Utilização
 
