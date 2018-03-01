@@ -70,6 +70,6 @@ Existem diversos componentes previamente configurados com máscaras de entrada e
 | `<cpfboxbind />` | CPF | `String` | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
 | `<cepboxbind />` | CEP | `String` | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
 | `<moneyboxbind />` | Moeda | **`BigDecimal`** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
-| `<telefoneboxbind /> | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
+| `<telefoneboxbind />` | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
 
  
