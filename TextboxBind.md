@@ -61,10 +61,10 @@ Existem diversos componentes previamente configurados com máscaras de entrada e
 
 | Tag | Máscara | Tipo do Objeto | Imagem |
 | :--- | :--------- | :------: | :------ |
-| `<cpfboxbind />` | CPF | `String` | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
-| `<cepboxbind />` | CEP | `String` | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
-| `<moneyboxbind />` | Moeda | **`BigDecimal`** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
-| `<telefoneboxbind />` | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
+| `<cpfboxbind />` | CPF | String | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
+| `<cepboxbind />` | CEP | String | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
+| `<moneyboxbind />` | Moeda | **BigDecimal** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
+| `<telefoneboxbind />` | Telefone | String | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
 
 ---
 
@@ -74,13 +74,13 @@ Existem diversos componentes previamente configurados com máscaras de entrada e
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
-| `nomeDoObjeto` | `String` | Especifica o objeto, do tipo [`String`](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html "java.lang.String"), que será vinculado ao componente. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
-| `id` | `String`  | Define um identificador único na *Zul* e funciona como alias para `nomeDoObjeto`, especificando apenas o nome da propriedade da classe entidade que será vinculada ao componente. **Não sobrescreve** o `nomeDoObjeto` se o mesmo tiver sido setado explicitamente. |
+| `nomeDoObjeto` | String | Especifica o objeto, do tipo [`String`](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html "java.lang.String"), que será vinculado ao componente. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
+| `id` | String  | Define um identificador único na *Zul* e funciona como alias para `nomeDoObjeto`, especificando apenas o nome da propriedade da classe entidade que será vinculada ao componente. **Não sobrescreve** o `nomeDoObjeto` se o mesmo tiver sido setado explicitamente. |
 
 #### Atributos de Configuração
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
-| `upper` | `Boolean` | Define se o texto sera convertido para caixa alta. Padrão `true`. |
-| `validarCampo` | `Boolean` | Define se o campo será validado pelas regras de negócio. Padrão `true`. | 
-| `type` | `String` | Se setado como *password* os caracteres não podem ser vistos e são substituídos por asteriscos. |
+| `upper` | Boolean | Define se o texto sera convertido para caixa alta. Padrão `true`. |
+| `validarCampo` | Boolean | Define se o campo será validado pelas regras de negócio. Padrão `true`. | 
+| `type` | String | Se setado como *password* os caracteres não podem ser vistos e são substituídos por asteriscos. |
