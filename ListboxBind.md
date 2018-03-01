@@ -1,7 +1,7 @@
 1. [ListboxBind](#componente-listboxbind)
     + [Utilização](#utilização)
 3. [Sumário](#sumário)
-    + [Atributos Essenciais](#atributos-xml)
+    + [Atributos Principais](#atributos-principais)
 
 ## Componente Listboxbind
 
@@ -65,7 +65,7 @@ Talvez você queira filtrar os itens que irão pertencer o modelo para limitar q
 
 ## Sumário
 
-#### Atributos XML
+#### Atributos Principais
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
