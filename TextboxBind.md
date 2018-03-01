@@ -9,7 +9,7 @@
 
 ![Textboxbind](./imagens/componentes/textboxbind.png)
 
-Este componente é uma *caixa de texto* utilizada para a manipulação de texto pelo usuário. Possuí *bind* automático com a propriedade da entidade que for setada no atributo `nomeDoObjeto`.
+Este componente é uma *caixa de texto* utilizada para a manipulação de texto pelo usuário. Possuí *bind* com a propriedade da classe entidade que for setada no atributo `nomeDoObjeto`.
 
 ## Sumário 
 
@@ -18,5 +18,5 @@ Este componente é uma *caixa de texto* utilizada para a manipulação de texto 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
 | nomeDoObjeto | String | Especifica a [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html "java.lang.String") que será vinculado ao componente. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
-| id | String  | Especifica o nome |
+| id | String  | Identificador único na *Zul* e alias para `nomeDoObjeto` especificando apenas o nome da propriedade da classe entidade que será vinculada ao componente. **Não** sobrescreve o `nomeDoObjeto` se o mesmo for setado explicitamente. |
 | multiplo | Boolean  | Especifica se o componente irá possuir seleção múltipla. Padrão `false`. |
