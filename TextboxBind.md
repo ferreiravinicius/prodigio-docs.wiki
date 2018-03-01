@@ -6,7 +6,7 @@
     + [MoneyboxBind](#componentes-estendidos-com-máscara)
     + [TelefoneboxBind](#componentes-estendidos-com-máscara)
 3. [Sumário](#sumário)
-    + [Atributos Essenciais](#atributos-essenciais)
+    + [Atributos Principais](#atributos-principais)
     + [Atributos de Configuração](#atributos-de-configuração)
 
 ## Componente TextBoxBind
@@ -65,7 +65,7 @@ Existem diversos componentes previamente configurados com máscaras de entrada e
 
 ## Sumário 
 
-#### Atributos Essenciais
+#### Atributos Principais
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
