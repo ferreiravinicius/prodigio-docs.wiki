@@ -3,6 +3,7 @@
 ###### Componentes
 + [TextboxBind e Máscaras](TextboxBind)  
 + [[ListboxBind]]
++ [[DateboxBind]]
 
 ###### Guias
 + [[Configurando Ambiente de Desenvolvimento]]  
