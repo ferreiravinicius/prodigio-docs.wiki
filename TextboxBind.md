@@ -79,4 +79,4 @@ Existem diversos componentes previamente configurados com máscaras de entrada e
 | :-------  | :-------: | :------------ | 
 | `upper` | Boolean | Define se o texto sera convertido para caixa alta. Padrão `true`. |
 | `validarCampo` | Boolean | Define se o campo será validado pelas regras de negócio. Padrão `true`. | 
-| `type` | String | Se setado como *password* os caracteres não podem ser vistos e são substituídos por asteriscos. |
+| `type` | String | Se setado como *`password`* os caracteres são substituídos por asteriscos. |
