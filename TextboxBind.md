@@ -1,11 +1,13 @@
 1. [TextboxBind](#componente-textboxbind)
     + [Utilização](#utilizaçao)
-    + [Atributos](#atributos-xml)
-2. [Componentes Estendidos com Máscara](#componentes-estendidos-com-mascara)
-    + [CpfboxBind](#componentes-estendidos-com-mascara)
-    + [CepboxBind](#componentes-estendidos-com-mascara)
-    + [MoneyboxBind](#componentes-estendidos-com-mascara)
-    + [TelefoneboxBind](#componentes-estendidos-com-mascara)
+2. [Componentes Estendidos com Máscara](#componentes-estendidos-com-máscara)
+    + [CpfboxBind](#componentes-estendidos-com-máscara)
+    + [CepboxBind](#componentes-estendidos-com-máscara)
+    + [MoneyboxBind](#componentes-estendidos-com-máscara)
+    + [TelefoneboxBind](#componentes-estendidos-com-máscara)
+3. [Sumário](#sumário)
+    + [[Atributos Essenciais]]
+    + [[Atributos de Configuração]]
 
 ## Componente TextBoxBind
 
@@ -51,9 +53,20 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 }
 ```
 
+## Componentes Estendidos com Máscara
+
+Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam as funcionalidades e funcionamento do `TextboxBind`.
+
+| Tag | Máscara | Tipo do Objeto | Imagem |
+| :--- | :--------- | :------: | :------ |
+| `<cpfboxbind />` | CPF | `String` | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
+| `<cepboxbind />` | CEP | `String` | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
+| `<moneyboxbind />` | Moeda | **`BigDecimal`** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
+| `<telefoneboxbind />` | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
+
 ## Sumário 
 
-#### Atributos Essênciais
+#### Atributos Essenciais
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
@@ -67,16 +80,3 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 | upper | Boolean | Define se o texto sera convertido para caixa alta. Padrão `true`. |
 | validarCampo | Define se o campo será validado pelas regras de negócio | `Boolean`. Padrão `true`. |
 | type | `String` | Se setado como *password* os caracteres não podem ser vistos e são substituídos por asteríscos. |
-
-## Componentes Estendidos com Máscara
-
-Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam as funcionalidades e funcionamento do `TextboxBind`.
-
-| Tag | Máscara | Tipo do Objeto | Imagem |
-| :--- | :--------- | :------: | :------ |
-| `<cpfboxbind />` | CPF | `String` | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
-| `<cepboxbind />` | CEP | `String` | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
-| `<moneyboxbind />` | Moeda | **`BigDecimal`** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
-| `<telefoneboxbind />` | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
-
- 
