@@ -21,7 +21,8 @@ Na classe entidade temos uma coleção que representa os dados persistidos e que
 ```java
 public class MinhaEntidadeVO extends TutorialBaseVO {
 	...
-	private Set<OutraEntidadeVO> colecaoPersistida = new LinkedHashSet<OutraEntidadeVO>();
+	private Set<OutraEntidadeVO> colecaoPersistida = 
+                new LinkedHashSet<OutraEntidadeVO>();
 	
 	@ManyToMany(fetch = FetchType.EAGER)
 	public Set<OutraEntidadeVO> getColecaoPersistida() {
