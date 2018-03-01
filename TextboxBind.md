@@ -2,10 +2,10 @@
     + [Utilização](#utilizaçao)
     + [Atributos](#atributos-xml)
 2. [Componentes Estendidos com Máscara](#componentes-estendidos-com-mascara)
-    + [CpfboxBind](#componente-cpfboxbind)
-    + [CepboxBind](#componente-cepboxbind)
-    + [MoneyboxBind](#componente-moneyboxbind)
-    + [TelefoneboxBind](#componente-telefoneboxbind)
+    + [CpfboxBind](#componentes-estendidos-com-mascara)
+    + [CepboxBind](#componentes-estendidos-com-mascara)
+    + [MoneyboxBind](#componentes-estendidos-com-mascara)
+    + [TelefoneboxBind](#componentes-estendidos-com-mascara)
 
 ## Componente TextBoxBind
 
@@ -63,9 +63,13 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 
 ## Componentes Estendidos com Máscara
 
-Existem diversos componentes devidamente configurados com máscaras nos campos referente a dados utilizados constantemente nos sistemas, e que herdam de TextboxBind.
+Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam as funcionalidades e funcionamento do `TextboxBind`.
 
-| Tag | Descrição | Imagem |
-| :--- | --------- | :------ |
-| `<cpfboxbind />` | Máscara de CPF | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
+| Tag | Máscara | Tipo do Objeto | Imagem |
+| :--- | :--------- | :------: | :------ |
+| `<cpfboxbind />` | CPF | `String` | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
+| `<cepboxbind />` | CEP | `String` | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
+| `<moneyboxbind />` | Moeda | **`BigDecimal`** | ![MoneyboxBind](./imagens/componentes/moneyboxbind.png) |
+| `<telefoneboxbind /> | Telefone | `String` | ![TelefoneBoxBind](./imagens/componentes/telefoneboxbind.png) |
+
  
