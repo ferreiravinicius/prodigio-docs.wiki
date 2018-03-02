@@ -7,7 +7,7 @@
 
 ![ListboxBind](./imagens/componentes/listboxbind.png "Componente ListboxBind")
 
-Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Representa uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html "javax.persistence.ManyToMany").
+Componente utilizado para listagem e seleção múltipla de uma coleção de objetos. Normalmente utilizada para representa uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html "javax.persistence.ManyToMany").
 
 ## Utilização
 
