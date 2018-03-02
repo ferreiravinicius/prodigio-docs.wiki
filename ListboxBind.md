@@ -1,6 +1,6 @@
 1. [ListboxBind](#componente-listboxbind)
     + [Utilização](#utilização)
-3. [Sumário](#sumário)
+2. [Sumário](#sumário)
     + [Atributos Principais](#atributos-principais)
 
 ## Componente Listboxbind
