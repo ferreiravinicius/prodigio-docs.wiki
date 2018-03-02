@@ -56,7 +56,7 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 
 Existem diversos componentes previamente configurados com máscaras de entrada e prontos para uso. Herdam o funcionamento do `TextboxBind`.
 
-| Tag | Máscara | Tipo do Objeto de Entrada | Imagem |
+| Tag | Máscara | Tipo de Entrada | Imagem |
 | :--- | :--------- | :------: | :------ |
 | `<cpfboxbind />` | CPF | String | ![Cpfboxbind](./imagens/componentes/cpfboxbind.png) |
 | `<cepboxbind />` | CEP | String | ![Cepboxbind](./imagens/componentes/cepboxbind.png) |
