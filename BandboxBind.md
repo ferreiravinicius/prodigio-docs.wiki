@@ -13,6 +13,10 @@ Este componente é uma caixa de texto especial que incorpora uma janela de popup
 
 Existem exemplos detalhados da utilização deste componente nos **tutoriais e snippets**, como [[Bandboxbind Aninhado com Dependência]].
 
+---
+
+O código a seguir exemplifica o uso típico do componente. Em XML na página ZUL:
+
 ```xml
 <bandboxbind nomeDoObjeto="classecontrole.objetoAtual.minhaPropriedade" />
 ```
