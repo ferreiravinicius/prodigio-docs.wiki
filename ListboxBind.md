@@ -15,10 +15,10 @@ O código a seguir exemplifica o uso típico do componente. Em XML na página ZU
 
 ```xml
 <listboxbind
-	multiplo="true"
+	isMultiplo="true"
 	nomeDoObjeto="classecontrole.objetoAtual.colecaoPersistida"
 	colecaoModelo="classecontrole.colecaoModelo"
-	label="Título Cabeçalho" />
+	titulo="Título Cabeçalho" />
 ```
 
 Na classe entidade temos uma coleção que representa os dados persistidos e que foi setado no atributo xml `nomeDoObjeto` do componente:
@@ -69,8 +69,11 @@ Talvez você queira filtrar os itens que irão pertencer o modelo para limitar q
 
 | Nome	    | Tipo      | Descrição     |
 | :-------  | :-------: | :------------ | 
+| `isMultiplo` | Boolean | Especifica se o componente irá possuir seleção múltipla. Padrão `false`. |
 | `nomeDoObjeto` | String | Especifica o objeto, do tipo [`Collection`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html "java.util.Collection"), que será vinculado ao componente e será persistido com os itens selecionados. Normalmente uma propriedade da classe entidade acessado pela expressão `classecontrole.objetoAtual.propriedade`.  |
 | `colecaoModelo` | String | Especifica o objeto, do tipo [`Collection`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html "java.util.Collection"), que servirá de modelo para preencher o componente com os itens selecionáveis. |
-| `multiplo` | Boolean | Especifica se o componente irá possuir seleção múltipla. Padrão `false`. |
+| `propriedadeVisualizada` | String | Especifica o nome da propriedade no objeto que será exibida em cada item listado no componente. Se não especificado invoca o método `toString()` do objeto. |
+| `titulo` | String | Define o título do cabeçalho do componente. Se não especificado o cabeçalho é omitido. |
+| `isDetalhe` | Boolean | Especifica se o componente esta sendo usado em detalhe (sendo filho de um Detbox). Inferido como `true` ao renderizar o componente se o mesmo estiver aninhado com um Detbox. |
 
 
