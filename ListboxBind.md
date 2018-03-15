@@ -1,5 +1,6 @@
 1. [ListboxBind](#componente-listboxbind)
-    + [Utilização](#utilização)
+    + [Utilização com Seleção Múltipla](#utilização-com-seleção-múltipla)
+    + [Utilização com Detalhe (Detbox)](#utilização-com-detalhe)
 2. [Sumário](#sumário)
     + [Atributos Principais](#atributos-principais)
 
@@ -7,9 +8,12 @@
 
 ![ListboxBind](./imagens/componentes/listboxbind.png "Componente ListboxBind")
 
-Componente utilizado para listagem e/ou seleção múltipla de uma coleção de objetos. Normalmente utilizada para representar uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html "javax.persistence.ManyToMany").
+Componente utilizado para listagem e/ou seleção múltipla de uma coleção de objetos.
 
-## Utilização
+## Utilização com Seleção Múltipla
+
+Normalmente utilizada para representar uma relação [`@ManyToMany`](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html "javax.persistence.ManyToMany").
+
 
 O código a seguir exemplifica o uso típico do componente. Em XML na página ZUL:
 
@@ -18,10 +22,11 @@ O código a seguir exemplifica o uso típico do componente. Em XML na página ZU
 	isMultiplo="true"
 	nomeDoObjeto="classecontrole.objetoAtual.colecaoPersistida"
 	colecaoModelo="classecontrole.colecaoModelo"
+	propriedadeVisualizada="nomePropriedade"
 	titulo="Título Cabeçalho" />
 ```
 
-Na classe entidade temos uma coleção que representa os dados persistidos e que foi setado no atributo xml `nomeDoObjeto` do componente:
+Na classe **entidade** temos uma coleção que representa os dados persistidos e que foi setado no atributo xml `nomeDoObjeto` do componente:
 
 ```java
 public class MinhaEntidadeVO extends TutorialBaseVO {
@@ -42,7 +47,7 @@ public class MinhaEntidadeVO extends TutorialBaseVO {
 }
 ```
 
-Na classe controle respectiva à entidade fornecemos uma lista modelo contendo todos os itens que poderão ser selecionados pelo usuário:
+Na classe **controle** respectiva à entidade fornecemos uma lista modelo contendo todos os itens que poderão ser selecionados pelo usuário:
 
 ```java
 public class MinhaEntidadeCtr extends TutorialBaseCtr<MinhaEntidadeVO> {
@@ -62,6 +67,10 @@ public class MinhaEntidadeCtr extends TutorialBaseCtr<MinhaEntidadeVO> {
 ```
 
 Talvez você queira filtrar os itens que irão pertencer o modelo para limitar quais objetos podem ser selecionados pelo usuário.
+
+## Utilização com Detalhe
+
+TODO
 
 ## Sumário
 
