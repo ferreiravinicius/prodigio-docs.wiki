@@ -1,3 +1,5 @@
+Teste
+
 1. [BandboxBind](#componente-bandboxbind)
     + [Utilização](#utilização)
 2. [Sumário](#sumário)
@@ -6,6 +8,8 @@
 ## Componente BandboxBind
 
 ![BandBoxBind](./imagens/componentes/bandboxbind-enum.png)
+
+![BandBoxBnd](./imagens/componentes/teste.gif)
 
 Este componente é uma caixa de texto especial que incorpora uma janela de popup customizada (conhecida também como *dropdown window*). A janela de popup é aberta automaticamente com o atalho `Alt + ↓` ou ao pressionar o ícone de lupa. Normalmente utilizado para listar objetos.
 
